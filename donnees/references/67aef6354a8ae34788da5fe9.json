@@ -1,0 +1,25 @@
+{
+ "numero": "24-86.702",
+ "date": "2025-02-12",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2024-11-08",
+  "juridiction": "cour d'appel de Lyon"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

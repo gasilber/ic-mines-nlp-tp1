@@ -1,0 +1,36 @@
+{
+ "numero": "24-10.365",
+ "date": "2025-03-26",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-10-11",
+  "juridiction": "cour d'appel de Saint-Denis"
+ },
+ "visa": [
+  "article L. 624-2 du code de commerce, dans sa rédaction antérieure à celle issue de l'ordonnance n° 2021-1193 du 15 septembre 2021 et l'article R. 624-5 du même code"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 624-2",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "R. 624-5",
+   "texte": "code de commerce"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "numero": "24-17.356",
+ "date": "2025-11-19",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-06-25",
+  "juridiction": "Tribunal judiciaire de Paris"
+ },
+ "visa": [
+  "article L. 2143-3 du code du travail"
+ ],
+ "renvoi": "tribunal judiciaire de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 2143-3",
+   "texte": "code du travail"
+  }
+ ]
+}

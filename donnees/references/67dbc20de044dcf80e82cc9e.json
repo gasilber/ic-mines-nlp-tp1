@@ -1,0 +1,42 @@
+{
+ "numero": "23-12.666",
+ "date": "2025-03-20",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-01-04",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "article L. 241-18, II, du code de la sécurité sociale et les articles L. 3121-44 et L. 3121-45 du code du travail, le premier dans sa rédaction issue de la loi n° 2012-958 du 16 août 2012, les derniers dans leur rédaction issue de la loi n° 2008-789 du 22 août 2008, applicables au litige"
+ ],
+ "renvoi": "cour d'appel de Rennes",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 241-18",
+   "texte": "code de la sécurité sociale"
+  },
+  {
+   "article": "L. 3121-44",
+   "texte": "code du travail"
+  },
+  {
+   "article": "L. 3121-45",
+   "texte": "code du travail"
+  }
+ ]
+}

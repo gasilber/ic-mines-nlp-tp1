@@ -1,0 +1,36 @@
+{
+ "numero": "23-22.110",
+ "date": "2025-11-05",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-05-11",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 32-1 et 559 du code de procédure civile"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "32-1",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "559",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

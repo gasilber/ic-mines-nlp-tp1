@@ -1,0 +1,28 @@
+{
+ "numero": "23-17.604",
+ "date": "2025-06-19",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-03-30",
+  "juridiction": "Cour d'appel de Limoges"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 7,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

@@ -1,0 +1,32 @@
+{
+ "numero": "24-15.901",
+ "date": "2025-10-15",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-28",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 1147 du code civil, dans sa rédaction antérieure à celle issue de l'ordonnance n° 2016-131 du 10 février 2016, et le principe d'une réparation intégrale sans perte ni profit pour la victime"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1147",
+   "texte": "code civil"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "numero": "24-17.095",
+ "date": "2025-11-13",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-04-17",
+  "juridiction": "Cour d'appel de Nancy"
+ },
+ "visa": [
+  "article R. 461-10, alinéas 1 à 4 du code de la sécurité sociale, dans sa rédaction issue du décret n° 2019-356 du 23 avril 2019"
+ ],
+ "renvoi": "cour d'appel de Metz",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ2",
+   "date": "2025-06-05",
+   "numero": "23-11.391"
+  }
+ ],
+ "articles": [
+  {
+   "article": "R. 461-10",
+   "texte": "code de la sécurité sociale"
+  }
+ ]
+}

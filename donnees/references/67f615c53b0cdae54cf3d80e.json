@@ -1,0 +1,36 @@
+{
+ "numero": "23-23.391",
+ "date": "2025-04-09",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-11-14",
+  "juridiction": "Cour d'appel de Douai"
+ },
+ "visa": [
+  "articles R. 3211-16, alinéa 1er, et R. 3211-18, alinéa 1er, du code de la santé publique"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "R. 3211-16",
+   "texte": "code de la santé publique"
+  },
+  {
+   "article": "R. 3211-18",
+   "texte": "code de la santé publique"
+  }
+ ]
+}

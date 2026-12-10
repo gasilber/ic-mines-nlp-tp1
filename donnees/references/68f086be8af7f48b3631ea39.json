@@ -1,0 +1,34 @@
+{
+ "numero": "24-15.549",
+ "date": "2025-10-16",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-21",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 4 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "4",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

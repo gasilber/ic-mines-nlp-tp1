@@ -1,0 +1,34 @@
+{
+ "numero": "23-11.430",
+ "date": "2025-03-05",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-09-29",
+  "juridiction": "Cour d'appel de Nîmes"
+ },
+ "visa": [
+  "article 757 du code civil"
+ ],
+ "renvoi": "cour d'appel de Montpellier",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "757",
+   "texte": "code civil"
+  }
+ ]
+}

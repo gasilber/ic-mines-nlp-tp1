@@ -1,0 +1,38 @@
+{
+ "numero": "24-17.245",
+ "date": "2025-10-15",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-27",
+  "juridiction": "Tribunal judiciaire de Bordeaux"
+ },
+ "visa": [
+  "articles 1103 et 1193 du code civil"
+ ],
+ "renvoi": "tribunal judiciaire de Bordeaux",
+ "article_700": [
+  1000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1103",
+   "texte": "code civil"
+  },
+  {
+   "article": "1193",
+   "texte": "code civil"
+  }
+ ]
+}

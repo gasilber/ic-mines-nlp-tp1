@@ -1,0 +1,32 @@
+{
+ "numero": "24-10.165",
+ "date": "2025-09-18",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-25",
+  "juridiction": "Cour d'appel de Nancy"
+ },
+ "visa": [
+  "article R. 124-4 du code des assurances"
+ ],
+ "renvoi": "cour d'appel de Metz",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "R. 124-4",
+   "texte": "code des assurances"
+  }
+ ]
+}

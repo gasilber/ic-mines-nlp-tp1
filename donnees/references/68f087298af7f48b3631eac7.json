@@ -1,0 +1,34 @@
+{
+ "numero": "23-15.985",
+ "date": "2025-10-16",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-03-22",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "article R. 243-59 du code de la sécurité sociale, dans sa rédaction applicable au litige"
+ ],
+ "renvoi": "cour d'appel de Rennes",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "R. 243-59",
+   "texte": "code de la sécurité sociale"
+  }
+ ]
+}

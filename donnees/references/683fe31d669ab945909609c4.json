@@ -1,0 +1,62 @@
+{
+ "numero": "24-13.648",
+ "date": "2025-06-04",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-27",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 10, paragraphe 2, de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales et 1240 du code civil"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ1",
+   "date": "2013-04-10",
+   "numero": "12-10.177"
+  },
+  {
+   "chambre": "civ1",
+   "date": "2014-01-22",
+   "numero": "12-35.264"
+  },
+  {
+   "chambre": "civ1",
+   "date": "2014-07-02",
+   "numero": "13-16.730"
+  },
+  {
+   "chambre": "civ3",
+   "date": "2016-11-03",
+   "numero": "15-17.150"
+  },
+  {
+   "chambre": "pl",
+   "date": "2023-11-17",
+   "numero": "21-20.723"
+  }
+ ],
+ "articles": [
+  {
+   "article": "10",
+   "texte": "Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+  },
+  {
+   "article": "1240",
+   "texte": "code civil"
+  }
+ ]
+}

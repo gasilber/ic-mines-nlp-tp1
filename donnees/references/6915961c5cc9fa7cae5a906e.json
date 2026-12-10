@@ -1,0 +1,36 @@
+{
+ "numero": "23-20.463",
+ "date": "2025-11-13",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-06-29",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ2",
+   "date": "2019-01-31",
+   "numero": "18-10.011"
+  },
+  {
+   "chambre": "civ3",
+   "date": "2020-03-19",
+   "numero": "19-13.459"
+  }
+ ],
+ "articles": []
+}

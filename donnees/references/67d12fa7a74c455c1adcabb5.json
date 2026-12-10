@@ -1,0 +1,33 @@
+{
+ "numero": "23-22.372",
+ "date": "2025-03-12",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-09-14",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "comm",
+   "date": "2022-09-21",
+   "numero": "19-26.203"
+  }
+ ],
+ "articles": []
+}

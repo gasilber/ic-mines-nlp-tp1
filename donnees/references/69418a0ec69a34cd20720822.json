@@ -1,0 +1,40 @@
+{
+ "numero": "25-80.369",
+ "date": "2025-12-16",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-10-17",
+  "juridiction": "cour d'appel de Basse-Terre"
+ },
+ "visa": [
+  "articles 6, 85 et 86 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Basse-Terre",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "6",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "85",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "86",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

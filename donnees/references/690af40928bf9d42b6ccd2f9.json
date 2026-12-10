@@ -1,0 +1,45 @@
+{
+ "numero": "24-22.303",
+ "date": "2025-11-05",
+ "chambre": "civ1",
+ "formation": "fs",
+ "publication": [
+  "b",
+  "r"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-11-21",
+  "juridiction": "Cour d'appel de Limoges"
+ },
+ "visa": [
+  "articles 1234 et 1304 du code civil, dans leur rédaction antérieure à celle issue de l'ordonnance n° 2016-131 du 10 février 2016"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 5,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ1",
+   "date": "1998-07-16",
+   "numero": "96-18.404"
+  }
+ ],
+ "articles": [
+  {
+   "article": "1234",
+   "texte": "code civil"
+  },
+  {
+   "article": "1304",
+   "texte": "code civil"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "numero": "24-10.672",
+ "date": "2025-11-13",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-20",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article L. 711-3, 1°, b), du code de la propriété intellectuelle"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 711-3",
+   "texte": "code de la propriété intellectuelle"
+  }
+ ]
+}

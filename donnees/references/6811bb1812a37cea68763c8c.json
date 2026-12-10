@@ -1,0 +1,42 @@
+{
+ "numero": "21-13.964",
+ "date": "2025-04-30",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2021-02-08",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 61, paragraphe 1, de la directive 2011/61/UE du 8 juin 2011 sur les gestionnaires de fonds d'investissement alternatifs et modifiant les directives 2003/41/CE et 2009/65/CE ainsi que les règlements (CE) n° 1060/2009 et (UE) n° 1095/2010, l'article L. 533-22-2 du code monétaire et financier dans sa rédaction issue de l'ordonnance n° 2013-676 du 25 juillet 2013, et l'article 33, I, de cette même ordonnance"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "61",
+   "texte": "directive 2011/61/UE du 8 juin 2011"
+  },
+  {
+   "article": "L. 533-22-2",
+   "texte": "code monétaire et financier"
+  },
+  {
+   "article": "33",
+   "texte": "ordonnance n° 2013-676 du 25 juillet 2013"
+  }
+ ]
+}

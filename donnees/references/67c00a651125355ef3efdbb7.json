@@ -1,0 +1,38 @@
+{
+ "numero": "23-18.219",
+ "date": "2025-02-27",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-04-20",
+  "juridiction": "Cour d'appel de Bourges"
+ },
+ "visa": [
+  "articles L. 145-28, alinéa 1er, et L. 145-57, alinéa 2, du code de commerce"
+ ],
+ "renvoi": "cour d'appel de Poitiers",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 3,
+  "conseiller_referendaire": 7,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 145-28",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "L. 145-57",
+   "texte": "code de commerce"
+  }
+ ]
+}

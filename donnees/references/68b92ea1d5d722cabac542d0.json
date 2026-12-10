@@ -1,0 +1,35 @@
+{
+ "numero": "23-17.912",
+ "date": "2025-09-04",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "renvoi",
+ "attaquee": {
+  "date": "2023-05-30",
+  "juridiction": "Cour d'appel de Pau"
+ },
+ "visa": [
+  "article 35 du décret n° 2015-233 du 27 février 2015 relatif au Tribunal des conflits et aux questions préjudicielles"
+ ],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 3,
+  "conseiller_referendaire": 7,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "35",
+   "texte": "décret n° 2015-233 du 27 février 2015"
+  }
+ ]
+}

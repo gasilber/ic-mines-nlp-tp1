@@ -1,0 +1,27 @@
+{
+ "numero": "24-12.076",
+ "date": "2025-10-15",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-11-10",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

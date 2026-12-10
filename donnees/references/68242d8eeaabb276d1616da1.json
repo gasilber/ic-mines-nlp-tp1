@@ -1,0 +1,27 @@
+{
+ "numero": "23-20.966",
+ "date": "2025-05-14",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-06-21",
+  "juridiction": "Cour d'appel de Bordeaux"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

@@ -1,0 +1,25 @@
+{
+ "numero": "24-17.038",
+ "date": "2025-12-03",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rabat",
+ "attaquee": {
+  "date": "2024-04-04",
+  "juridiction": "Cour d'appel de Bordeaux"
+ },
+ "visa": [],
+ "renvoi": "cour d'appel d'Agen",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

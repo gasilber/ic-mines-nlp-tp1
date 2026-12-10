@@ -1,0 +1,27 @@
+{
+ "numero": "21-14.162",
+ "date": "2025-05-07",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2021-01-12",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  5000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

@@ -1,0 +1,36 @@
+{
+ "numero": "24-15.483",
+ "date": "2025-11-05",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-02-29",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 1353 et 2314, ce dernier dans sa rédaction antérieure à celle issue de l'ordonnance n° 2021-1192 du 15 septembre 2021, du code civil"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1353",
+   "texte": "code civil"
+  },
+  {
+   "article": "2314",
+   "texte": "code civil"
+  }
+ ]
+}

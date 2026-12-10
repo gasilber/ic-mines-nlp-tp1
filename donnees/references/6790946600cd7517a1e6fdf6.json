@@ -1,0 +1,33 @@
+{
+ "numero": "22-21.443",
+ "date": "2025-01-22",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2022-09-01",
+  "juridiction": "Cour d'appel de Grenoble"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "comm",
+   "date": "2021-07-07",
+   "numero": "20-12.030"
+  }
+ ],
+ "articles": []
+}

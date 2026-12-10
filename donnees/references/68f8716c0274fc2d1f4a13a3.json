@@ -1,0 +1,34 @@
+{
+ "numero": "24-16.345",
+ "date": "2025-10-22",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-04-09",
+  "juridiction": "Cour d'appel d'Orléans"
+ },
+ "visa": [
+  "article 1353, alinéa 1er, du code civil"
+ ],
+ "renvoi": "cour d'appel de Bourges",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1353",
+   "texte": "code civil"
+  }
+ ]
+}

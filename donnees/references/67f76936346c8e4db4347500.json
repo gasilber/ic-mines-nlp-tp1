@@ -1,0 +1,27 @@
+{
+ "numero": "23-21.473",
+ "date": "2025-04-10",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-07-27",
+  "juridiction": "Cour d'appel de Metz"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

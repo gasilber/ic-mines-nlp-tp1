@@ -1,0 +1,36 @@
+{
+ "numero": "23-14.831",
+ "date": "2025-06-26",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-02-15",
+  "juridiction": "Cour d'appel de Versailles"
+ },
+ "visa": [
+  "articles L. 1235-4 et L. 1235-5 du code du travail, le premier dans sa rédaction antérieure à celle issue de la loi n° 2023-1196 du 28 décembre 2023"
+ ],
+ "renvoi": "cour d'appel de Versailles",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 1235-4",
+   "texte": "code du travail"
+  },
+  {
+   "article": "L. 1235-5",
+   "texte": "code du travail"
+  }
+ ]
+}

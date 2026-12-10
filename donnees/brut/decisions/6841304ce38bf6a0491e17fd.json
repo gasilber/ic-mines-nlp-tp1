@@ -1,0 +1,72 @@
+{
+ "id": "6841304ce38bf6a0491e17fd",
+ "source": "jurinet",
+ "text": "CIV. 3\n \n CC\n \n \n \n COUR DE CASSATION\n ______________________\n \n \n Arrêt du 5 juin 2025\n \n \n \n \n Irrecevabilité\n \n \n Mme TEILLER, président\n \n \n \n Arrêt n° 290 F-D\n \n Pourvoi n° K 23-20.180 \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E \n \n _________________________\n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n ARRÊT DE LA COUR DE CASSATION, TROISIÈME CHAMBRE CIVILE, DU 5 JUIN 2025\n \n 1°/ M. [T] [K],\n \n 2°/ Mme [O] [K],\n \n tous deux domiciliés [Adresse 1],\n \n ont formé le pourvoi n° K 23-20.180 contre le jugement rendu le 16 décembre 2022 par le tribunal de proximité de Molsheim, dans le litige les opposant à M. [H] [N], exerçant sous l'enseigne Bruche multiservices, domicilié [Adresse 2], défendeur à la cassation.\n \n Les demandeurs invoquent, à l'appui de leur pourvoi, un moyen de cassation.\n \n Le dossier a été communiqué au procureur général.\n \n Sur le rapport de Mme Foucher-Gros, conseiller, les observations de Me Balat, avocat de M. et Mme [K], après débats en l'audience publique du 29 avril 2025 où étaient présents Mme Teiller, président, Mme Foucher-Gros, conseiller rapporteur, M. Boyer, conseiller doyen, et Mme Maréville, greffier de chambre,\n \n la troisième chambre civile de la Cour de cassation, composée des président et conseillers précités, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n Recevabilité du pourvoi examinée d'office\n \n 1. Après avis donné aux parties conformément à l'article 1015 du code de procédure civile, il est fait application des articles 35, alinéa 2, 40 et 605 du code de procédure civile.\n \n 2. Le pourvoi en cassation n'est ouvert qu'à l'encontre des jugements rendus en dernier ressort.\n \n 3. Le jugement qui statue sur une demande indéterminée est, sauf disposition contraire, susceptible d'appel. \n \n 4. Le jugement du 16 décembre 2022, qui s'est prononcé à la fois sur la demande en résolution d'un contrat, laquelle est par nature indéterminée, et sur la demande en restitution de l'acompte versé pour la prestation qui en faisait l'objet, est susceptible d'appel.\n \n 5. En conséquence, le pourvoi formé le 22 août 2023 contre ce jugement exactement qualifié en premier ressort n'est pas recevable. \n \n PAR CES MOTIFS, la Cour :\n \n DÉCLARE IRRECEVABLE le pourvoi ;\n \n Condamne M. et Mme [K] aux dépens ; \n En application de l'article 700 du code de procédure civile, rejette la demande ;\n \n Ainsi fait et jugé par la Cour de cassation, troisième chambre civile, et prononcé publiquement le cinq juin deux mille vingt-cinq par mise à disposition de l'arrêt au greffe de la Cour, les parties ayant été préalablement avisées dans les conditions prévues au deuxième alinéa de l'article 450 du code de procédure civile.",
+ "chamber": "civ3",
+ "decision_date": "2025-06-05",
+ "decision_datetime": "2025-06-04T22:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:C300290",
+ "jurisdiction": "cc",
+ "number": "23-20.180",
+ "numbers": [
+  "23-20.180"
+ ],
+ "publication": [],
+ "solution": "irrecevabilite",
+ "type": "other",
+ "formation": "frh",
+ "update_date": "2025-06-12",
+ "update_datetime": "2025-06-12T18:30:12.634Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1361
+   }
+  ],
+  "motivations": [
+   {
+    "start": 1361,
+    "end": 2210
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 2210,
+    "end": 2722
+   }
+  ]
+ },
+ "contested": {
+  "date": "2022-12-16",
+  "title": "Tribunal de proximité de Molsheim",
+  "jurisdiction": "Tribunal de proximité de Molsheim",
+  "number": "22/00275"
+ },
+ "forward": null,
+ "timeline": [
+  {
+   "date": "2022-12-16",
+   "title": "Tribunal de proximité de Molsheim",
+   "jurisdiction": "Tribunal de proximité de Molsheim",
+   "number": "22/00275"
+  },
+  {
+   "date": "2025-06-05",
+   "title": "Cour de cassation\nTroisième chambre civile",
+   "jurisdiction": "Cour de cassation",
+   "chamber": "Troisième chambre civile",
+   "solution": "Irrecevabilité",
+   "number": "K2320180"
+  }
+ ],
+ "partial": false,
+ "visa": [],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

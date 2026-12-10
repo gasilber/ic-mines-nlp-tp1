@@ -1,0 +1,36 @@
+{
+ "numero": "24-83.090",
+ "date": "2025-10-14",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-21",
+  "juridiction": "cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 800-2 et R. 249-5 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "800-2",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "R. 249-5",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

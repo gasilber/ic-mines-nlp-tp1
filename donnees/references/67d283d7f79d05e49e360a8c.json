@@ -1,0 +1,54 @@
+{
+ "numero": "24-11.508",
+ "date": "2025-03-13",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-11-10",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 6 de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, 8 et 9 de la Déclaration des droits de l'homme et du citoyen, les principes de personnalité et d'individualisation de la peine qui en découlent et les articles L. 631-7 et L. 651-2 du code de la construction et de l'habitation"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "2024-07-11",
+   "numero": "23-10.467"
+  }
+ ],
+ "articles": [
+  {
+   "article": "6",
+   "texte": "Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+  },
+  {
+   "article": "8",
+   "texte": "Déclaration des droits de l'homme et du citoyen"
+  },
+  {
+   "article": "9",
+   "texte": "Déclaration des droits de l'homme et du citoyen"
+  },
+  {
+   "article": "L. 631-7",
+   "texte": "code de la construction et de l'habitation"
+  },
+  {
+   "article": "L. 651-2",
+   "texte": "code de la construction et de l'habitation"
+  }
+ ]
+}

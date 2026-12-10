@@ -1,0 +1,68 @@
+{
+ "id": "685e9fd87ad6edfa58ef1829",
+ "source": "jurinet",
+ "text": "N° A 25-80.094 F-D\n \n N° 00876\n \n \n ODVS\n 24 JUIN 2025\n \n \n CASSATION\n \n \n M. BONNAL président,\n \n \n \n \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E\n ________________________________________\n \n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n ARRÊT DE LA COUR DE CASSATION, CHAMBRE CRIMINELLE, \n DU 24 JUIN 2025\n \n \n \n M. [R] [J] a formé un pourvoi contre le jugement du tribunal de police de Paris, en date du 12 septembre 2024, qui, pour contravention au code de la route, l'a condamné à 135 euros d'amende.\n \n Un mémoire personnel a été produit.\n \n Sur le rapport de M. Leblanc, conseiller référendaire, et les conclusions de M. Lagauche, avocat général, après débats en l'audience publique du 27 mai 2025 où étaient présents M. Bonnal, président, M. Leblanc, conseiller rapporteur, M. Sottet, conseiller de la chambre, et Mme Dang Van Sung, greffier de chambre,\n \n la chambre criminelle de la Cour de cassation, composée en application de l'article 567-1-1 du code de procédure pénale, des président et conseillers précités, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n \n \n \n Faits et procédure\n \n 1. Il résulte du jugement attaqué et des pièces de procédure ce qui suit.\n \n 2. M. [R] [J] a été poursuivi pour avoir conduit un véhicule sans ceinture de sécurité.\n \n 3. Il a fait opposition le 8 août 2023 à l'exécution de l'ordonnance pénale le condamnant de ce chef, notifiée le 18 avril 2023 par lettre recommandée avec accusé de réception revenue avec la mention « n'habite pas à l'adresse indiquée ».\n \n 4. Le tribunal de police a déclaré son opposition irrecevable comme étant tardive.\n \n Examen du moyen\n \n Enoncé du moyen\n \n 5. Le moyen, pris de la violation de l'article 527 du code de procédure pénale, critique le jugement attaqué en ce qu'il a déclaré irrecevable comme tardive l'opposition formée à l'encontre de l'ordonnance pénale, alors qu'il résulte de l'avis de réception de la lettre recommandée que M. [J] n'a pas reçu notification de cette décision.\n \n Réponse de la Cour\n \n Vu l'article 527 du code de procédure pénale : \n \n 6. Selon ce texte, le prévenu peut former opposition à l'exécution d'une ordonnance pénale dans un délai de trente jours à compter de la date d'envoi de la lettre recommandée avec demande d'avis de réception par laquelle cette décision lui est notifiée. S'il ne résulte pas de cet avis que le prévenu a reçu la lettre de notification, l'opposition reste recevable jusqu'à l'expiration du même délai qui court de la date à laquelle l'intéressé a eu connaissance de la condamnation, soit par un acte d'exécution, soit par tout autre moyen.\n \n 7. Après avoir relevé que l'ordonnance pénale, rendue le 21 mars 2023, a été notifiée par lettre recommandée du 18 avril 2023, le juge de proximité déclare que l'opposition formée par le prévenu le 8 août 2023 est irrecevable comme tardive.\n \n \n \n 8. En se prononçant ainsi, alors que la lettre notifiant l'ordonnance a été retournée à l'expéditeur avec la mention « n'habite pas à l'adresse indiquée », le tribunal de police a méconnu le sens et la portée du texte susvisé.\n \n 9. La cassation est par conséquent encourue.\n \n PAR CES MOTIFS, la Cour :\n \n CASSE et ANNULE, en toutes ses dispositions, le jugement susvisé du tribunal de police de Paris, en date du 12 septembre 2024, et pour qu'il soit à nouveau jugé, conformément à la loi ;\n \n RENVOIE la cause et les parties devant le tribunal de police de Paris, autrement composé, à ce désigné par délibération spéciale prise en chambre du conseil ;\n \n ORDONNE l'impression du présent arrêt, sa transcription sur les registres du greffe du tribunal de police de Paris et sa mention en marge ou à la suite du jugement annulé ;\n \n Ainsi fait et jugé par la Cour de cassation, chambre criminelle, et prononcé par le président en son audience publique du vingt-quatre juin deux mille vingt-cinq.",
+ "chamber": "cr",
+ "decision_date": "2025-06-24",
+ "decision_datetime": "2025-06-23T22:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:CR00876",
+ "jurisdiction": "cc",
+ "number": "25-80.094",
+ "numbers": [
+  "25-80.094"
+ ],
+ "publication": [],
+ "solution": "cassation",
+ "type": "other",
+ "formation": "frh",
+ "update_date": "2025-07-04",
+ "update_datetime": "2025-07-04T18:30:07.961Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1124
+   }
+  ],
+  "expose": [
+   {
+    "start": 1124,
+    "end": 1642
+   }
+  ],
+  "moyens": [
+   {
+    "start": 1642,
+    "end": 2021
+   }
+  ],
+  "motivations": [
+   {
+    "start": 2021,
+    "end": 3161
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 3161,
+    "end": 3880
+   }
+  ]
+ },
+ "contested": null,
+ "forward": null,
+ "timeline": null,
+ "partial": false,
+ "visa": [
+  {
+   "title": "Article <a href=\"https://www.legifrance.gouv.fr/search/code?tab_selection=code&searchField=ALL&query=527+code+de+proc%C3%A9dure+p%C3%A9nale&page=1&init=true\" target=\"_blank\">527</a> du code de procédure pénale."
+  }
+ ],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

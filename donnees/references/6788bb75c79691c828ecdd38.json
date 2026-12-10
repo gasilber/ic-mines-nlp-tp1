@@ -1,0 +1,44 @@
+{
+ "numero": "23-21.174",
+ "date": "2025-01-16",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2022-11-24",
+  "juridiction": "Tribunal judiciaire de Nice"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 5,
+  "conseiller_referendaire": 4,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "1996-12-17",
+   "numero": "88-70.033"
+  },
+  {
+   "chambre": "civ3",
+   "date": "2008-12-17",
+   "numero": "07-17.739"
+  },
+  {
+   "chambre": "civ3",
+   "date": "2011-06-07",
+   "numero": "99-70.266"
+  }
+ ],
+ "articles": []
+}

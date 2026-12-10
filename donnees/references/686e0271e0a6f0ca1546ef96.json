@@ -1,0 +1,44 @@
+{
+ "numero": "24-10.625",
+ "date": "2025-07-09",
+ "chambre": "civ1",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-04-11",
+  "juridiction": "Tribunal judiciaire de Marseille"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 3,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ1",
+   "date": "2005-03-15",
+   "numero": "02-15.940"
+  },
+  {
+   "chambre": "civ1",
+   "date": "2013-04-10",
+   "numero": "12-14.219"
+  },
+  {
+   "chambre": "civ1",
+   "date": "2014-11-26",
+   "numero": "13-18.819"
+  }
+ ],
+ "articles": []
+}

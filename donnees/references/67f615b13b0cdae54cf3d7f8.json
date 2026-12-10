@@ -1,0 +1,49 @@
+{
+ "numero": "23-17.359",
+ "date": "2025-04-09",
+ "chambre": "soc",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2021-03-18",
+  "juridiction": "Cour d'appel de Noumea"
+ },
+ "visa": [
+  "articles Lp. 114-1, Lp. 114-7, Lp. 143-6 et R. 143-3 du code du travail de Nouvelle-Calédonie"
+ ],
+ "renvoi": "cour d'appel de Nouméa",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 4,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "Lp. 114-1",
+   "texte": "code du travail de Nouvelle-Calédonie"
+  },
+  {
+   "article": "Lp. 114-7",
+   "texte": "code du travail de Nouvelle-Calédonie"
+  },
+  {
+   "article": "Lp. 143-6",
+   "texte": "code du travail de Nouvelle-Calédonie"
+  },
+  {
+   "article": "R. 143-3",
+   "texte": "code du travail de Nouvelle-Calédonie"
+  }
+ ]
+}

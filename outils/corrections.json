@@ -1,0 +1,159 @@
+[
+ {
+  "id": "683fe32d669ab945909609de",
+  "champ": "publication",
+  "avant": [
+   "b"
+  ],
+  "valeur": [
+   "n"
+  ],
+  "raison": "Le texte porte « Arrêt n° 410 F », sans lettre de publication. La publication au Bulletin a été décidée après l'arrêt."
+ },
+ {
+  "id": "690c4b5f1f8a20b910ebb9f6",
+  "champ": "publication",
+  "avant": [
+   "b"
+  ],
+  "valeur": [
+   "n"
+  ],
+  "raison": "Le texte porte « FS-D », la marque d'une décision non publiée. La publication au Bulletin a été décidée après l'arrêt."
+ },
+ {
+  "id": "691d848202bad2f30af40f30",
+  "champ": "attaquee",
+  "avant": {
+   "date": "2022-02-03",
+   "juridiction": "Cour d'appel d'Aix en Provence"
+  },
+  "valeur": {
+   "date": "2022-03-07",
+   "juridiction": "cour d'appel d'Aix-en-Provence"
+  },
+  "raison": "Deux pourvois joints. L'API donne la décision attaquée par le second, la convention prend celle du premier : « contre l'ordonnance rendue le 7 mars 2022 par le premier président de la cour d'appel d'Aix-en-Provence »."
+ },
+ {
+  "id": "67e3a477dfcf522ee2c32588",
+  "champ": "attaquee",
+  "avant": {
+   "date": "2023-10-11",
+   "juridiction": "Cour d'appel de Saint Denis de la Réunion"
+  },
+  "valeur": {
+   "date": "2023-10-11",
+   "juridiction": "cour d'appel de Saint-Denis"
+  },
+  "raison": "Le texte écrit « la cour d'appel de Saint-Denis », l'API « Cour d'appel de Saint-Denis de la Réunion »."
+ },
+ {
+  "id": "683005e6ceb4e14e4f68ceff",
+  "champ": "solution",
+  "avant": "designation",
+  "valeur": "nonlieu",
+  "raison": "L'en-tête du texte nomme la solution « NON-LIEU A DESIGNATION DE JURIDICTION »."
+ },
+ {
+  "id": "67bd64bdaaa51f7544bbbc1d",
+  "champ": "attaquee",
+  "avant": null,
+  "valeur": {
+   "date": "2023-09-12",
+   "juridiction": "tribunal de police de Créteil"
+  },
+  "raison": "« L'officier du ministère public près le tribunal de police de Créteil a formé un pourvoi contre le jugement n° 493 dudit tribunal, en date du 12 septembre 2023 » : le tribunal est nommé avant « contre »."
+ },
+ {
+  "id": "6849128573d71a3e1cc31dc5",
+  "champ": "attaquee",
+  "avant": null,
+  "valeur": {
+   "date": "2024-09-16",
+   "juridiction": "tribunal de police de Nantes"
+  },
+  "raison": "« L'officier du ministère public près le tribunal de police de Nantes a formé un pourvoi contre le jugement dudit tribunal, en date du 16 septembre 2024 » : le tribunal est nommé avant « contre »."
+ },
+ {
+  "id": "677e298e7273c3590cec1101",
+  "champ": "composition",
+  "avant": {
+   "president": 1,
+   "rapporteur": 1,
+   "greffier": 2
+  },
+  "valeur": {
+   "president": 1,
+   "rapporteur": 1,
+   "greffier": 1
+  },
+  "raison": "Une magistrate est nommée sans fonction immédiatement avant la greffière (« Mme … et Mme …, greffier de chambre »). Elle n'est pas comptée, car elle n'est pas greffière."
+ },
+ {
+  "id": "67e3a46edfcf522ee2c3257c",
+  "champ": "composition",
+  "avant": {
+   "president": 1,
+   "rapporteur": 1,
+   "greffier": 2
+  },
+  "valeur": {
+   "president": 1,
+   "rapporteur": 1,
+   "greffier": 1
+  },
+  "raison": "Une magistrate est nommée sans fonction immédiatement avant la greffière (« Mme …, et Mme …, greffier de chambre »). Elle n'est pas comptée, car elle n'est pas greffière."
+ },
+ {
+  "id": "6915979f5cc9fa7cae5abfe9",
+  "champ": "composition",
+  "avant": {
+   "president": 1,
+   "rapporteur": 1,
+   "doyen": 1,
+   "conseiller": 4,
+   "conseiller_referendaire": 3,
+   "avocat_general": 1,
+   "greffier": 1
+  },
+  "valeur": {
+   "president": 1,
+   "rapporteur": 1,
+   "doyen": 1,
+   "conseiller": 4,
+   "conseiller_referendaire": 4,
+   "avocat_general": 1,
+   "greffier": 1
+  },
+  "raison": "Un point tient lieu de virgule entre deux noms de conseillers référendaires (« MM. …. …, conseillers référendaires »)."
+ },
+ {
+  "id": "6811bb1812a37cea68763c8c",
+  "champ": "articles",
+  "avant": [
+   {
+    "article": "61",
+    "texte": "directive 2011/61/UE du 8 juin 2011"
+   },
+   {
+    "article": "L. 533-22-2",
+    "texte": "code monétaire et financier"
+   }
+  ],
+  "valeur": [
+   {
+    "article": "61",
+    "texte": "directive 2011/61/UE du 8 juin 2011"
+   },
+   {
+    "article": "L. 533-22-2",
+    "texte": "code monétaire et financier"
+   },
+   {
+    "article": "33",
+    "texte": "ordonnance n° 2013-676 du 25 juillet 2013"
+   }
+  ],
+  "raison": "« l'article 33, I, de cette même ordonnance » renvoie à l'ordonnance n° 2013-676 du 25 juillet 2013, nommée seulement dans la clause de version qui précède."
+ }
+]

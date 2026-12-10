@@ -1,0 +1,40 @@
+{
+ "numero": "23-14.619",
+ "date": "2025-06-05",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-01-04",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 1643 du code civil"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "2009-12-16",
+   "numero": "09-10.540"
+  }
+ ],
+ "articles": [
+  {
+   "article": "1643",
+   "texte": "code civil"
+  }
+ ]
+}

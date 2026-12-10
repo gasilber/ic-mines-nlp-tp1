@@ -1,0 +1,28 @@
+{
+ "numero": "18-18.706",
+ "date": "2025-07-09",
+ "chambre": "civ1",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2018-03-27",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 6,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

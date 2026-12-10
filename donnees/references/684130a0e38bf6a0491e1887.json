@@ -1,0 +1,41 @@
+{
+ "numero": "23-11.394",
+ "date": "2025-06-05",
+ "chambre": "civ2",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-11-30",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "articles R. 461-9 et R. 461-10, alinéas 1 à 4 du code de la sécurité sociale, dans leur rédaction issue du décret n° 2019-356 du 23 avril 2019"
+ ],
+ "renvoi": "cour d'appel d'Angers",
+ "article_700": [
+  1500
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 6,
+  "conseiller_referendaire": 3,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "R. 461-9",
+   "texte": "code de la sécurité sociale"
+  },
+  {
+   "article": "R. 461-10",
+   "texte": "code de la sécurité sociale"
+  }
+ ]
+}

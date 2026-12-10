@@ -1,0 +1,41 @@
+{
+ "numero": "24-14.195",
+ "date": "2025-10-16",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-02-20",
+  "juridiction": "Cour d'appel de Grenoble"
+ },
+ "visa": [
+  "alinéas 1er et 2 de l'article 44 bis et l'article 46 de la loi n° 86-1290 du 23 décembre 1986, dans leur version issue de la loi n° 2017-86 du 27 janvier 2017"
+ ],
+ "renvoi": "cour d'appel de Lyon",
+ "article_700": [
+  1000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 5,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "44 bis",
+   "texte": "loi n° 86-1290 du 23 décembre 1986"
+  },
+  {
+   "article": "46",
+   "texte": "loi n° 86-1290 du 23 décembre 1986"
+  }
+ ]
+}

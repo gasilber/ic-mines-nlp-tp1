@@ -1,0 +1,47 @@
+{
+ "numero": "24-15.316",
+ "date": "2025-10-22",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-02-27",
+  "juridiction": "Cour d'appel de Cayenne"
+ },
+ "visa": [
+  "articles L. 1226-9 et L. 1226-13 du code du travail",
+  "articles L. 8221-5 et L. 8223-1 du code du travail"
+ ],
+ "renvoi": "cour d'appel de Cayenne",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 1226-9",
+   "texte": "code du travail"
+  },
+  {
+   "article": "L. 1226-13",
+   "texte": "code du travail"
+  },
+  {
+   "article": "L. 8221-5",
+   "texte": "code du travail"
+  },
+  {
+   "article": "L. 8223-1",
+   "texte": "code du travail"
+  }
+ ]
+}

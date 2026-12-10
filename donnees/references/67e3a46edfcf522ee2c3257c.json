@@ -1,0 +1,26 @@
+{
+ "numero": "24-12.203",
+ "date": "2025-03-26",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-12-12",
+  "juridiction": "Cour d'appel de Poitiers"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

@@ -1,0 +1,38 @@
+{
+ "numero": "24-16.503",
+ "date": "2025-10-23",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-05",
+  "juridiction": "Cour d'appel de Riom"
+ },
+ "visa": [
+  "article 1315, devenu 1353, du code civil"
+ ],
+ "renvoi": "cour d'appel de Limoges",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1315",
+   "texte": "code civil"
+  },
+  {
+   "article": "1353",
+   "texte": "code civil"
+  }
+ ]
+}

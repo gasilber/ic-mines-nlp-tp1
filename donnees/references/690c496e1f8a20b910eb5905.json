@@ -1,0 +1,29 @@
+{
+ "numero": "23-21.454",
+ "date": "2025-11-06",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2021-10-19",
+  "juridiction": "Cour d'appel de Montpellier"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 5,
+  "conseiller_referendaire": 5,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

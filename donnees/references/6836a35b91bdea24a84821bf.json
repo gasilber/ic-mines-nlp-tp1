@@ -1,0 +1,41 @@
+{
+ "numero": "24-16.592",
+ "date": "2025-05-28",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-06-06",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [
+  "articles L. 461-1 et L. 461-3 du code de l'urbanisme"
+ ],
+ "renvoi": "cour d'appel d'Aix-en-Provence",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 3,
+  "conseiller_referendaire": 5,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 461-1",
+   "texte": "code de l'urbanisme"
+  },
+  {
+   "article": "L. 461-3",
+   "texte": "code de l'urbanisme"
+  }
+ ]
+}

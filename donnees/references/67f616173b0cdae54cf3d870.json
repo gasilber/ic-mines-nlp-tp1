@@ -1,0 +1,29 @@
+{
+ "numero": "22-24.653",
+ "date": "2025-04-09",
+ "chambre": "soc",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2022-10-20",
+  "juridiction": "Cour d'appel de Caen"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 3,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

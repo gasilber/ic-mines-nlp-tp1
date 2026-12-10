@@ -1,0 +1,32 @@
+{
+ "numero": "24-17.698",
+ "date": "2025-09-24",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-05-28",
+  "juridiction": "Cour d'appel de Grenoble"
+ },
+ "visa": [
+  "principe d'égalité de traitement et l'article 5 de l'accord pour l'organisation du travail en marche continue en cinq équipes signé au sein de la société Tredi le 12 décembre 1996"
+ ],
+ "renvoi": "cour d'appel de Lyon",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "5",
+   "texte": "accord pour l'organisation du travail en marche continue en cinq équipes signé au sein de la société Tredi le 12 décembre 1996"
+  }
+ ]
+}

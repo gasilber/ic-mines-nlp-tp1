@@ -1,0 +1,27 @@
+{
+ "numero": "24-81.273",
+ "date": "2025-03-18",
+ "chambre": "cr",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "irrecevabilite",
+ "attaquee": {
+  "date": "2023-11-10",
+  "juridiction": "cour d'appel de Bordeaux"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 5,
+  "conseiller_referendaire": 4,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

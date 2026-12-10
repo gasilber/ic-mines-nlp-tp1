@@ -1,0 +1,34 @@
+{
+ "numero": "22-21.498",
+ "date": "2025-10-23",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-05-12",
+  "juridiction": "Cour d'appel de Papeete"
+ },
+ "visa": [
+  "article 6, alinéa 3, du code de procédure civile de Polynésie française"
+ ],
+ "renvoi": "cour d'appel de Papeete",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "6",
+   "texte": "code de procédure civile de Polynésie française"
+  }
+ ]
+}

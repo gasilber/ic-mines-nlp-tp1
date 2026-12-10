@@ -1,0 +1,45 @@
+{
+ "numero": "24-10.453",
+ "date": "2025-04-29",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-11-15",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 1er et 24 de la convention collective nationale des transports routiers et activités auxiliaires du transport du 21 décembre 1950 et l'article 1er de l'accord ARTT du 18 avril 2002",
+  "article 624 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1er",
+   "texte": "convention collective nationale des transports routiers et activités auxiliaires du transport du 21 décembre 1950"
+  },
+  {
+   "article": "24",
+   "texte": "convention collective nationale des transports routiers et activités auxiliaires du transport du 21 décembre 1950"
+  },
+  {
+   "article": "1er",
+   "texte": "accord ARTT du 18 avril 2002"
+  },
+  {
+   "article": "624",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

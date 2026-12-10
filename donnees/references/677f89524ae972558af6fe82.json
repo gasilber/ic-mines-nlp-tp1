@@ -1,0 +1,38 @@
+{
+ "numero": "23-13.334",
+ "date": "2025-01-09",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-12-07",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 14 et 33, alinéa 2, du décret n° 67-23 du 17 mars 1967"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "14",
+   "texte": "décret n° 67-23 du 17 mars 1967"
+  },
+  {
+   "article": "33",
+   "texte": "décret n° 67-23 du 17 mars 1967"
+  }
+ ]
+}

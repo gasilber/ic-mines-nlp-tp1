@@ -1,0 +1,27 @@
+{
+ "numero": "24-17.357",
+ "date": "2025-06-18",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2024-04-11",
+  "juridiction": "Cour d'appel de Bourges"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

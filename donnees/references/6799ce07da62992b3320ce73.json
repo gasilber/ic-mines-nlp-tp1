@@ -1,0 +1,37 @@
+{
+ "numero": "24-83.746",
+ "date": "2025-01-29",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-04-03",
+  "juridiction": "cour d'appel de Douai"
+ },
+ "visa": [
+  "articles 99 et 593 du code de procédure pénale",
+  "article 593 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Douai",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "99",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "593",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

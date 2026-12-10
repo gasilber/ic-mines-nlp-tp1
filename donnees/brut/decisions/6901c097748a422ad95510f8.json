@@ -1,0 +1,68 @@
+{
+ "id": "6901c097748a422ad95510f8",
+ "source": "jurinet",
+ "text": "N° D 25-82.305 F-D\n \n N° 01365\n \n \n SL2\n 29 OCTOBRE 2025\n \n \n CASSATION\n \n \n M. BONNAL président,\n \n \n \n \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E\n ________________________________________\n \n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n ARRÊT DE LA COUR DE CASSATION, CHAMBRE CRIMINELLE, \n DU 29 OCTOBRE 2025\n \n \n \n M. [G] [T], partie civile, a formé un pourvoi contre l'arrêt de la chambre de l'instruction de la cour d'appel de Paris, 4e section, en date du 5 février 2025, qui, dans la procédure suivie, sur sa plainte, contre personne non dénommée des chefs d'escroquerie et recel, a déclaré irrecevable son appel de l'ordonnance du juge d'instruction s'étant déclaré incompétent.\n \n Un mémoire personnel a été produit.\n \n Sur le rapport de M. Gillis, conseiller référendaire, et les conclusions de Mme Bellone, avocat général référendaire, après débats en l'audience publique du 24 septembre 2025 où étaient présents M. Bonnal, président, M. Gillis, conseiller rapporteur, M. Samuel, conseiller de la chambre, et Mme Lavaud, greffier de chambre,\n \n la chambre criminelle de la Cour de cassation, composée en application de l'article 567-1-1 du code de procédure pénale, des président et conseillers précités, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n Faits et procédure\n \n 1. Il résulte de l'arrêt attaqué et des pièces soumises à l'examen de la Cour de cassation ce qui suit.\n \n 2. M. [G] [T] a porté plainte et s'est constitué partie civile des chefs d'escroquerie et de recel.\n \n 3. Par ordonnance du 24 janvier 2023, le juge d'instruction s'est déclaré incompétent en raison du lieu des faits dénoncés.\n \n 4. M. [T] a relevé appel de cette décision.\n \n Examen des moyens\n \n Sur le premier moyen\n \n Enoncé du moyen\n \n 5. Le moyen est pris de la violation des articles 591 et 593 du code de procédure pénale.\n \n 6. Le moyen critique l'arrêt attaqué en ce qu'il a déclaré l'appel de l'ordonnance du juge d'instruction irrecevable alors que la date de l'audience de la chambre de l'instruction n'a pas été notifiée à la partie civile.\n \n Réponse de la Cour\n \n Vu l'article 197 du code de procédure pénale :\n \n 7. Selon ce texte, le procureur général notifie par lettre recommandée à chacune des parties et à son avocat la date à laquelle l'affaire sera appelée à l'audience.\n \n 8. Cette formalité, qui a pour objet de mettre en temps voulu les parties et leurs avocats en mesure de prendre connaissance du dossier, de produire leurs mémoires et, éventuellement, de présenter leurs observations à l'audience de la chambre de l'instruction, doit être respectée à peine de nullité.\n \n 9. L'arrêt attaqué mentionne que la date de l'audience devant la chambre de l'instruction a été notifiée à la partie civile le 9 janvier 2025.\n \n \n 10. Cependant il résulte des pièces de la procédure que l'avis délivré par le procureur général, destiné à informer M. [T] de la date de l'audience de la chambre de l'instruction, a été envoyé à l'adresse fournie par la partie civile lorsque celle-ci est sortie de détention et n'a pas été envoyé à l'adresse figurant dans l'acte d'appel de l'intéressé, postérieur à sa sortie de détention. La lettre recommandée ne lui est pas parvenue et a été retournée au greffe.\n \n 11. Par ailleurs, M. [T] n'était ni présent ni représenté lors de l'audience et aucun mémoire n'a été déposé.\n \n 12. En l'état de ces constatations, d'où il résulte qu'il a été porté atteinte aux intérêts du demandeur, la cassation est encourue. \n \n PAR CES MOTIFS, et sans qu'il y ait lieu d'examiner les autres moyens de cassation proposés, la Cour :\n \n CASSE et ANNULE, en toutes ses dispositions, l'arrêt susvisé de la chambre de l'instruction de la cour d'appel de Paris, en date du 5 février 2025, et pour qu'il soit à nouveau jugé, conformément à la loi ;\n \n RENVOIE la cause et les parties devant la chambre de l'instruction de la cour d'appel de Paris, autrement composée, à ce désignée par délibération spéciale prise en chambre du conseil ;\n \n ORDONNE l'impression du présent arrêt, sa transcription sur les registres du greffe de la chambre de l'instruction de la cour d'appel de Paris et sa mention en marge ou à la suite de l'arrêt annulé ;\n \n Ainsi fait et jugé par la Cour de cassation, chambre criminelle, et prononcé par le président en son audience publique du vingt-neuf octobre deux mille vingt-cinq.",
+ "chamber": "cr",
+ "decision_date": "2025-10-29",
+ "decision_datetime": "2025-10-28T23:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:CR01365",
+ "jurisdiction": "cc",
+ "number": "25-82.305",
+ "numbers": [
+  "25-82.305"
+ ],
+ "publication": [],
+ "solution": "cassation",
+ "type": "other",
+ "formation": "frh",
+ "update_date": "2025-11-05",
+ "update_datetime": "2025-11-05T19:30:03.024Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1311
+   }
+  ],
+  "expose": [
+   {
+    "start": 1311,
+    "end": 1717
+   }
+  ],
+  "moyens": [
+   {
+    "start": 1717,
+    "end": 2098
+   }
+  ],
+  "motivations": [
+   {
+    "start": 2098,
+    "end": 3510
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 3510,
+    "end": 4381
+   }
+  ]
+ },
+ "contested": null,
+ "forward": null,
+ "timeline": null,
+ "partial": false,
+ "visa": [
+  {
+   "title": "Article <a href=\"https://www.legifrance.gouv.fr/search/code?tab_selection=code&searchField=ALL&query=197+code+de+procedure+penale&page=1&init=true\" target=\"_blank\">197</a> du code de procedure penale."
+  }
+ ],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

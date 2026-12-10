@@ -1,0 +1,36 @@
+{
+ "numero": "24-17.007",
+ "date": "2025-07-02",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-05-02",
+  "juridiction": "Cour d'appel de Lyon"
+ },
+ "visa": [
+  "articles 455, alinéa 1, et 954, alinéa 4, du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Lyon",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "455",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "954",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "numero": "23-21.074",
+ "date": "2025-06-25",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-07-11",
+  "juridiction": "Cour d'appel de Montpellier"
+ },
+ "visa": [
+  "articles 1103 et 1383 du code civil",
+  "article 1353 du code civil",
+  "articles 4 et 5 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Montpellier",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1103",
+   "texte": "code civil"
+  },
+  {
+   "article": "1383",
+   "texte": "code civil"
+  },
+  {
+   "article": "1353",
+   "texte": "code civil"
+  },
+  {
+   "article": "4",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "5",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

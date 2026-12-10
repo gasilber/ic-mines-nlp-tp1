@@ -1,0 +1,32 @@
+{
+ "numero": "23-21.898",
+ "date": "2025-01-29",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-06-29",
+  "juridiction": "Cour d'appel de Montpellier"
+ },
+ "visa": [
+  "article L. 1221-1 du code du travail"
+ ],
+ "renvoi": "cour d'appel de Lyon",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 1221-1",
+   "texte": "code du travail"
+  }
+ ]
+}

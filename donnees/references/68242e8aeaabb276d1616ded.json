@@ -1,0 +1,32 @@
+{
+ "numero": "24-81.166",
+ "date": "2025-05-14",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-01-22",
+  "juridiction": "cour d'appel d'Aix-en-Provence"
+ },
+ "visa": [
+  "article 593 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel d'Aix-en-Provence",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "593",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

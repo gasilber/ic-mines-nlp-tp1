@@ -1,0 +1,33 @@
+{
+ "numero": "24-80.893",
+ "date": "2025-12-02",
+ "chambre": "cr",
+ "formation": "fp",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-12-19",
+  "juridiction": "cour d'appel de Toulouse"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 12,
+  "conseiller_referendaire": 3,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "cr",
+   "date": "2018-11-27",
+   "numero": "17-83.602"
+  }
+ ],
+ "articles": []
+}

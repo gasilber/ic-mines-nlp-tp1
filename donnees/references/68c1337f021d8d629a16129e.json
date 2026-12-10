@@ -1,0 +1,38 @@
+{
+ "numero": "24-16.400",
+ "date": "2025-09-10",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-04-11",
+  "juridiction": "Cour d'appel de Papeete"
+ },
+ "visa": [
+  "articles L. 621-43 et L. 621-46 du code de commerce dans leur rédaction applicable en Polynésie française"
+ ],
+ "renvoi": "cour d'appel de Papeete",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 621-43",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "L. 621-46",
+   "texte": "code de commerce"
+  }
+ ]
+}

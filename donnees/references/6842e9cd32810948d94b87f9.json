@@ -1,0 +1,24 @@
+{
+ "numero": "25-83.864",
+ "date": "2025-06-04",
+ "chambre": "cr",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "nonlieu",
+ "attaquee": null,
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 6,
+  "conseiller_referendaire": 2,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

@@ -1,0 +1,34 @@
+{
+ "numero": "24-15.651",
+ "date": "2025-10-08",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-02-16",
+  "juridiction": "Cour d'appel de Toulouse"
+ },
+ "visa": [
+  "article L. 3171-4 du code du travail"
+ ],
+ "renvoi": "cour d'appel de Bordeaux",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 3171-4",
+   "texte": "code du travail"
+  }
+ ]
+}

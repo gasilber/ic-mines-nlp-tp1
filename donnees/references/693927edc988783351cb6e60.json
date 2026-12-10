@@ -1,0 +1,38 @@
+{
+ "numero": "23-22.620",
+ "date": "2025-12-10",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-04",
+  "juridiction": "Cour d'appel d'Orléans"
+ },
+ "visa": [
+  "articles 815-9, alinéa 2, et 815-10, alinéa 3, du code civil"
+ ],
+ "renvoi": "cour d'appel de Bourges",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "815-9",
+   "texte": "code civil"
+  },
+  {
+   "article": "815-10",
+   "texte": "code civil"
+  }
+ ]
+}

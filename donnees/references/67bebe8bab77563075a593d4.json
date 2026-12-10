@@ -1,0 +1,38 @@
+{
+ "numero": "23-21.063",
+ "date": "2025-02-26",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-07-11",
+  "juridiction": "Cour d'appel de Montpellier"
+ },
+ "visa": [
+  "articles 1108 et 1134 du code civil, dans leur rédaction antérieure à celle issue de l'ordonnance du 10 février 2016"
+ ],
+ "renvoi": "cour d'appel de Nîmes",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1108",
+   "texte": "code civil"
+  },
+  {
+   "article": "1134",
+   "texte": "code civil"
+  }
+ ]
+}

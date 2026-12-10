@@ -1,0 +1,34 @@
+{
+ "numero": "23-19.271",
+ "date": "2025-03-19",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-06-07",
+  "juridiction": "Cour d'appel de Toulouse"
+ },
+ "visa": [
+  "article 16 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Montpellier",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "16",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

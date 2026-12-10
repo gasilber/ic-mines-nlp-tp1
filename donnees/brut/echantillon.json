@@ -1,0 +1,1225 @@
+{
+ "graine": 2026,
+ "periode": [
+  "2025-01-01",
+  "2025-12-31"
+ ],
+ "par_chambre": 50,
+ "types_exclus": [
+  "qpc",
+  "avis",
+  "ordonnance",
+  "saisie"
+ ],
+ "formations_exclues": [
+  "frr"
+ ],
+ "solutions_exclues": [
+  "qpc",
+  "qpcother",
+  "avis",
+  "other"
+ ],
+ "decisions": [
+  {
+   "chambre": "civ1",
+   "id": "67c7f84dd80e40890638ec7b"
+  },
+  {
+   "chambre": "civ1",
+   "id": "683fe32d669ab945909609de"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68d392e80a396ba0a4747329"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68d4d7921e8f43fdd30b5e0d"
+  },
+  {
+   "chambre": "civ1",
+   "id": "691eb9300faf9858cdf51166"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67c00a5c1125355ef3efdbab"
+  },
+  {
+   "chambre": "civ1",
+   "id": "6811bc0212a37cea68763dcc"
+  },
+  {
+   "chambre": "civ1",
+   "id": "690af3c028bf9d42b6ccbd9a"
+  },
+  {
+   "chambre": "civ1",
+   "id": "691597745cc9fa7cae5abcbc"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68ef37f410fb86995ec6ea3e"
+  },
+  {
+   "chambre": "civ1",
+   "id": "686e0271e0a6f0ca1546ef96"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68ef381510fb86995ec6ea6c"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68e5fabca28a47f8aa01638d"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68ca5ab1892376614a8345b7"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68f8716c0274fc2d1f4a13a3"
+  },
+  {
+   "chambre": "civ1",
+   "id": "686f56463f11a71c18e86a7c"
+  },
+  {
+   "chambre": "civ1",
+   "id": "681af5b50dfb1f09369ce1f9"
+  },
+  {
+   "chambre": "civ1",
+   "id": "677e298e7273c3590cec1101"
+  },
+  {
+   "chambre": "civ1",
+   "id": "690af40928bf9d42b6ccd2f9"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67ac550d91acc6fabdb2ceef"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67c7f840d80e40890638ec6b"
+  },
+  {
+   "chambre": "civ1",
+   "id": "6836a33b91bdea24a848218b"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67bebe6aab77563075a593aa"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68b7e3a1d8ce8d4698ffd1a5"
+  },
+  {
+   "chambre": "civ1",
+   "id": "678787b0012a55caa6d166fb"
+  },
+  {
+   "chambre": "civ1",
+   "id": "692fe06f0437ac0245b83a9e"
+  },
+  {
+   "chambre": "civ1",
+   "id": "692fe04c0437ac0245b82ed9"
+  },
+  {
+   "chambre": "civ1",
+   "id": "683fe31d669ab945909609c4"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67f615c53b0cdae54cf3d80e"
+  },
+  {
+   "chambre": "civ1",
+   "id": "6864c7943355b57104228e57"
+  },
+  {
+   "chambre": "civ1",
+   "id": "681af5c90dfb1f09369ce211"
+  },
+  {
+   "chambre": "civ1",
+   "id": "684bb58227c66872f035aa5a"
+  },
+  {
+   "chambre": "civ1",
+   "id": "6852513fa7fdae5a8046f31f"
+  },
+  {
+   "chambre": "civ1",
+   "id": "685ce2510c5506317f3be83e"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68d4d7941e8f43fdd30b5e0f"
+  },
+  {
+   "chambre": "civ1",
+   "id": "691d846f02bad2f30af40d5d"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67a30988eaef5a22b443b3b9"
+  },
+  {
+   "chambre": "civ1",
+   "id": "6943a8a875782d5f0685720a"
+  },
+  {
+   "chambre": "civ1",
+   "id": "684a6c283ec57bb95fcfd59d"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67bebe5aab77563075a59398"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68ef37f610fb86995ec6ea40"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68e5faaea28a47f8aa016379"
+  },
+  {
+   "chambre": "civ1",
+   "id": "6836a34291bdea24a8482195"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68b7e3aed8ce8d4698ffd1b5"
+  },
+  {
+   "chambre": "civ1",
+   "id": "67da684d9adb0fcda38e0089"
+  },
+  {
+   "chambre": "civ1",
+   "id": "691d848202bad2f30af40f30"
+  },
+  {
+   "chambre": "civ1",
+   "id": "693927edc988783351cb6e60"
+  },
+  {
+   "chambre": "civ1",
+   "id": "6942532861c46255e171596f"
+  },
+  {
+   "chambre": "civ1",
+   "id": "68f087548af7f48b3631eafd"
+  },
+  {
+   "chambre": "civ1",
+   "id": "683fe315669ab945909609b8"
+  },
+  {
+   "chambre": "civ2",
+   "id": "6788bb81c79691c828ecdd42"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68c27322def1b35fcc39fa55"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68c27310def1b35fcc39fa3f"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68e74c810ebbd151ceb999ae"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68de293d5eaf3d95fe752d59"
+  },
+  {
+   "chambre": "civ2",
+   "id": "67c947ea1a107e0f606ad601"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68cba04de4abb8795b568fd3"
+  },
+  {
+   "chambre": "civ2",
+   "id": "693135c383684346b6374e4b"
+  },
+  {
+   "chambre": "civ2",
+   "id": "691ebad30faf9858cdf582c5"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68f9c18f0a84a5e5f0033f1c"
+  },
+  {
+   "chambre": "civ2",
+   "id": "67dbc1f5e044dcf80e82cc7e"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68de29485eaf3d95fe752d67"
+  },
+  {
+   "chambre": "civ2",
+   "id": "690c492c1f8a20b910eb4111"
+  },
+  {
+   "chambre": "civ2",
+   "id": "693a801f3e607b3c21137426"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68f9c18f0a84a5e5f0033eea"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68cba04be4abb8795b568fd1"
+  },
+  {
+   "chambre": "civ2",
+   "id": "691597055cc9fa7cae5aa223"
+  },
+  {
+   "chambre": "civ2",
+   "id": "684130a0e38bf6a0491e1887"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68de29385eaf3d95fe752d51"
+  },
+  {
+   "chambre": "civ2",
+   "id": "6927fc2c011fb71514eb9b4b"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68f087208af7f48b3631eabb"
+  },
+  {
+   "chambre": "civ2",
+   "id": "690c49731f8a20b910eb5aea"
+  },
+  {
+   "chambre": "civ2",
+   "id": "691596e35cc9fa7cae5aa046"
+  },
+  {
+   "chambre": "civ2",
+   "id": "6788bb83c79691c828ecdd44"
+  },
+  {
+   "chambre": "civ2",
+   "id": "6931358f83684346b6374b13"
+  },
+  {
+   "chambre": "civ2",
+   "id": "682ebbcc9d9918cbebdef227"
+  },
+  {
+   "chambre": "civ2",
+   "id": "67e4f409482b9311fa9a3e52"
+  },
+  {
+   "chambre": "civ2",
+   "id": "679b20c7b4b66853bd28e78e"
+  },
+  {
+   "chambre": "civ2",
+   "id": "691596fd5cc9fa7cae5aa1c4"
+  },
+  {
+   "chambre": "civ2",
+   "id": "67d28429f79d05e49e360af8"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68de295f5eaf3d95fe752d81"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68e89634f14914fb075ebca3"
+  },
+  {
+   "chambre": "civ2",
+   "id": "67ee2264f089b5be7f66c96c"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68f087298af7f48b3631eac7"
+  },
+  {
+   "chambre": "civ2",
+   "id": "682ebbda9d9918cbebdef239"
+  },
+  {
+   "chambre": "civ2",
+   "id": "67dbc20de044dcf80e82cc9e"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68e74c7f0ebbd151ceb9999c"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68e74c8b0ebbd151ceb999d8"
+  },
+  {
+   "chambre": "civ2",
+   "id": "691eb8fb0faf9858cdf4fc37"
+  },
+  {
+   "chambre": "civ2",
+   "id": "6841308ee38bf6a0491e1869"
+  },
+  {
+   "chambre": "civ2",
+   "id": "6927faa4011fb71514eb6def"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68d4d6c11e8f43fdd30b5d03"
+  },
+  {
+   "chambre": "civ2",
+   "id": "685ce21a0c5506317f3be7f6"
+  },
+  {
+   "chambre": "civ2",
+   "id": "691eb90b0faf9858cdf50040"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68f9c18f0a84a5e5f0033f35"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68f0871f8af7f48b3631eab9"
+  },
+  {
+   "chambre": "civ2",
+   "id": "68e74c770ebbd151ceb9993a"
+  },
+  {
+   "chambre": "civ2",
+   "id": "681af5de0dfb1f09369ce22f"
+  },
+  {
+   "chambre": "civ2",
+   "id": "6853d9dd5253664177a3e730"
+  },
+  {
+   "chambre": "civ2",
+   "id": "684a6bb73ec57bb95fcfd50b"
+  },
+  {
+   "chambre": "civ3",
+   "id": "677f895a4ae972558af6fe8a"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6788bb75c79691c828ecdd38"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67e4f3b4482b9311fa9a3de4"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68f9c1530a84a5e5f0032e5f"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6927fc96011fb71514eba502"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6915961c5cc9fa7cae5a906e"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68c272dcdef1b35fcc39f9fd"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6811bb4b12a37cea68763cd0"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68413044e38bf6a0491e17f1"
+  },
+  {
+   "chambre": "civ3",
+   "id": "691596115cc9fa7cae5a8fcb"
+  },
+  {
+   "chambre": "civ3",
+   "id": "690c48d81f8a20b910eb25f5"
+  },
+  {
+   "chambre": "civ3",
+   "id": "691eb8b30faf9858cdf4ea27"
+  },
+  {
+   "chambre": "civ3",
+   "id": "691597b75cc9fa7cae5ac1e4"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68f086b88af7f48b3631ea31"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6943a81c75782d5f068539fa"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6791e528febfd77128dded26"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6853d9f75253664177a3e758"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68661eac55c314fc837104cf"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68f9c1530a84a5e5f0032e5c"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67c00ae71125355ef3efdc67"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68f086be8af7f48b3631ea39"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6927fa0e011fb71514eb49e2"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6836a35b91bdea24a84821bf"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68f9c1180a84a5e5f0031edc"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67f76936346c8e4db4347500"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68e74c3f0ebbd151ceb998e8"
+  },
+  {
+   "chambre": "civ3",
+   "id": "690c496e1f8a20b910eb5905"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67a45bf26f209ee13f481a96"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6841304ce38bf6a0491e17fd"
+  },
+  {
+   "chambre": "civ3",
+   "id": "691597bb5cc9fa7cae5ac22b"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68c272eedef1b35fcc39fa13"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67c00ae41125355ef3efdc63"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6811bb4312a37cea68763cc6"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68de28e55eaf3d95fe752ce7"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67dbc201e044dcf80e82cc8e"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68f9c1180a84a5e5f0031ed3"
+  },
+  {
+   "chambre": "civ3",
+   "id": "677f8a694ae972558af6fff8"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67c00a651125355ef3efdbb7"
+  },
+  {
+   "chambre": "civ3",
+   "id": "677f89494ae972558af6fe76"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68f9c1180a84a5e5f0031ed9"
+  },
+  {
+   "chambre": "civ3",
+   "id": "693a806e3e607b3c211383c8"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67adc661ff4fdee7ba5c535e"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6811bb4912a37cea68763cce"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6836a2d791bdea24a84820dd"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67d283d7f79d05e49e360a8c"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6791e5ddfebfd77128ddee18"
+  },
+  {
+   "chambre": "civ3",
+   "id": "6841304fe38bf6a0491e1801"
+  },
+  {
+   "chambre": "civ3",
+   "id": "68b92ea1d5d722cabac542d0"
+  },
+  {
+   "chambre": "civ3",
+   "id": "67e4f3bc482b9311fa9a3dee"
+  },
+  {
+   "chambre": "civ3",
+   "id": "677f89524ae972558af6fe82"
+  },
+  {
+   "chambre": "comm",
+   "id": "6852511ba7fdae5a8046f2e7"
+  },
+  {
+   "chambre": "comm",
+   "id": "6942531961c46255e1715371"
+  },
+  {
+   "chambre": "comm",
+   "id": "691595bd5cc9fa7cae5a7135"
+  },
+  {
+   "chambre": "comm",
+   "id": "67da686d9adb0fcda38e00b5"
+  },
+  {
+   "chambre": "comm",
+   "id": "692fe0040437ac0245b8291c"
+  },
+  {
+   "chambre": "comm",
+   "id": "681af4fa0dfb1f09369ce0f9"
+  },
+  {
+   "chambre": "comm",
+   "id": "690af37b28bf9d42b6ccabfd"
+  },
+  {
+   "chambre": "comm",
+   "id": "67da682b9adb0fcda38e005d"
+  },
+  {
+   "chambre": "comm",
+   "id": "691597af5cc9fa7cae5ac14a"
+  },
+  {
+   "chambre": "comm",
+   "id": "684a6b683ec57bb95fcfd4a9"
+  },
+  {
+   "chambre": "comm",
+   "id": "67bebe8bab77563075a593d4"
+  },
+  {
+   "chambre": "comm",
+   "id": "68d3930e0a396ba0a474735b"
+  },
+  {
+   "chambre": "comm",
+   "id": "67e3a477dfcf522ee2c32588"
+  },
+  {
+   "chambre": "comm",
+   "id": "68525111a7fdae5a8046f2d9"
+  },
+  {
+   "chambre": "comm",
+   "id": "691d844802bad2f30af4095b"
+  },
+  {
+   "chambre": "comm",
+   "id": "68ca5ac1892376614a8345c9"
+  },
+  {
+   "chambre": "comm",
+   "id": "68c13380021d8d629a1612a0"
+  },
+  {
+   "chambre": "comm",
+   "id": "67e3a465dfcf522ee2c32570"
+  },
+  {
+   "chambre": "comm",
+   "id": "691d84c502bad2f30af4156b"
+  },
+  {
+   "chambre": "comm",
+   "id": "6811bb1812a37cea68763c8c"
+  },
+  {
+   "chambre": "comm",
+   "id": "68c1336a021d8d629a161284"
+  },
+  {
+   "chambre": "comm",
+   "id": "6787878d012a55caa6d166cd"
+  },
+  {
+   "chambre": "comm",
+   "id": "67c7f859d80e40890638ec89"
+  },
+  {
+   "chambre": "comm",
+   "id": "68c1337f021d8d629a16129e"
+  },
+  {
+   "chambre": "comm",
+   "id": "67ac552891acc6fabdb2cf11"
+  },
+  {
+   "chambre": "comm",
+   "id": "67a30925eaef5a22b443b33f"
+  },
+  {
+   "chambre": "comm",
+   "id": "6864c7993355b57104228e5d"
+  },
+  {
+   "chambre": "comm",
+   "id": "686e0237e0a6f0ca1546ef46"
+  },
+  {
+   "chambre": "comm",
+   "id": "6790946600cd7517a1e6fdf6"
+  },
+  {
+   "chambre": "comm",
+   "id": "691d845002bad2f30af40a15"
+  },
+  {
+   "chambre": "comm",
+   "id": "690af38428bf9d42b6ccae0c"
+  },
+  {
+   "chambre": "comm",
+   "id": "685ce1ad0c5506317f3be764"
+  },
+  {
+   "chambre": "comm",
+   "id": "6852510da7fdae5a8046f2d3"
+  },
+  {
+   "chambre": "comm",
+   "id": "68ef37d510fb86995ec6ea16"
+  },
+  {
+   "chambre": "comm",
+   "id": "685ce1aa0c5506317f3be760"
+  },
+  {
+   "chambre": "comm",
+   "id": "67d12fa7a74c455c1adcabb5"
+  },
+  {
+   "chambre": "comm",
+   "id": "691595ce5cc9fa7cae5a87f5"
+  },
+  {
+   "chambre": "comm",
+   "id": "690af36828bf9d42b6cca7a5"
+  },
+  {
+   "chambre": "comm",
+   "id": "6942531161c46255e1714fb2"
+  },
+  {
+   "chambre": "comm",
+   "id": "67eccf2105aee137f36c34d9"
+  },
+  {
+   "chambre": "comm",
+   "id": "67e3a46edfcf522ee2c3257c"
+  },
+  {
+   "chambre": "comm",
+   "id": "6811bb2812a37cea68763ca0"
+  },
+  {
+   "chambre": "comm",
+   "id": "68dce215bc55f2c6aba501a9"
+  },
+  {
+   "chambre": "comm",
+   "id": "6864c7503355b57104228dff"
+  },
+  {
+   "chambre": "comm",
+   "id": "68f8713a0274fc2d1f4a1363"
+  },
+  {
+   "chambre": "comm",
+   "id": "681af5d30dfb1f09369ce21f"
+  },
+  {
+   "chambre": "comm",
+   "id": "67ac552291acc6fabdb2cf09"
+  },
+  {
+   "chambre": "comm",
+   "id": "692fe00a0437ac0245b829a4"
+  },
+  {
+   "chambre": "comm",
+   "id": "68ca5a7a892376614a834575"
+  },
+  {
+   "chambre": "comm",
+   "id": "679094a800cd7517a1e6fe52"
+  },
+  {
+   "chambre": "soc",
+   "id": "6811bc2412a37cea68763de2"
+  },
+  {
+   "chambre": "soc",
+   "id": "67f615ad3b0cdae54cf3d7f4"
+  },
+  {
+   "chambre": "soc",
+   "id": "6799cea6da62992b3320ceb3"
+  },
+  {
+   "chambre": "soc",
+   "id": "6939289bc988783351cb8a44"
+  },
+  {
+   "chambre": "soc",
+   "id": "6799ceb2da62992b3320cebf"
+  },
+  {
+   "chambre": "soc",
+   "id": "68f870d90274fc2d1f4a130b"
+  },
+  {
+   "chambre": "soc",
+   "id": "6811badd12a37cea68763c3c"
+  },
+  {
+   "chambre": "soc",
+   "id": "691d846702bad2f30af40cea"
+  },
+  {
+   "chambre": "soc",
+   "id": "679093fe00cd7517a1e6fd8a"
+  },
+  {
+   "chambre": "soc",
+   "id": "67d12fa1a74c455c1adcabad"
+  },
+  {
+   "chambre": "soc",
+   "id": "692fdfd90437ac0245b82631"
+  },
+  {
+   "chambre": "soc",
+   "id": "6819a1eeea7b3f881e0af48b"
+  },
+  {
+   "chambre": "soc",
+   "id": "6926a8d877bf00d0f5e9bf38"
+  },
+  {
+   "chambre": "soc",
+   "id": "67da68109adb0fcda38e0039"
+  },
+  {
+   "chambre": "soc",
+   "id": "67eccee505aee137f36c348f"
+  },
+  {
+   "chambre": "soc",
+   "id": "67f616173b0cdae54cf3d870"
+  },
+  {
+   "chambre": "soc",
+   "id": "68ca5a24892376614a834533"
+  },
+  {
+   "chambre": "soc",
+   "id": "683fe0936fab8d4927bf1fa6"
+  },
+  {
+   "chambre": "soc",
+   "id": "68e5fa6aa28a47f8aa016321"
+  },
+  {
+   "chambre": "soc",
+   "id": "693927bcc988783351cb66b0"
+  },
+  {
+   "chambre": "soc",
+   "id": "68dce1d5bc55f2c6aba50157"
+  },
+  {
+   "chambre": "soc",
+   "id": "67bebecbab77563075a59424"
+  },
+  {
+   "chambre": "soc",
+   "id": "68ca59d5892376614a834517"
+  },
+  {
+   "chambre": "soc",
+   "id": "684912cb73d71a3e1cc31e3d"
+  },
+  {
+   "chambre": "soc",
+   "id": "6811bad912a37cea68763c36"
+  },
+  {
+   "chambre": "soc",
+   "id": "686e01e3e0a6f0ca1546ef08"
+  },
+  {
+   "chambre": "soc",
+   "id": "67f615b13b0cdae54cf3d7f8"
+  },
+  {
+   "chambre": "soc",
+   "id": "683fe0746fab8d4927bf1f7c"
+  },
+  {
+   "chambre": "soc",
+   "id": "690af2b828bf9d42b6cc7b99"
+  },
+  {
+   "chambre": "soc",
+   "id": "691dc78502bad2f30afd8281"
+  },
+  {
+   "chambre": "soc",
+   "id": "68dce1d9bc55f2c6aba5015d"
+  },
+  {
+   "chambre": "soc",
+   "id": "683fe0c46fab8d4927bf1fe4"
+  },
+  {
+   "chambre": "soc",
+   "id": "690af2c928bf9d42b6cc7ee5"
+  },
+  {
+   "chambre": "soc",
+   "id": "67f615f63b0cdae54cf3d84c"
+  },
+  {
+   "chambre": "soc",
+   "id": "685ce1860c5506317f3be73a"
+  },
+  {
+   "chambre": "soc",
+   "id": "692fdf9c0437ac0245b8228e"
+  },
+  {
+   "chambre": "soc",
+   "id": "6915979f5cc9fa7cae5abfe9"
+  },
+  {
+   "chambre": "soc",
+   "id": "68ef379e10fb86995ec6e9d6"
+  },
+  {
+   "chambre": "soc",
+   "id": "67d12f03a74c455c1adcaaf9"
+  },
+  {
+   "chambre": "soc",
+   "id": "692fdfc90437ac0245b82544"
+  },
+  {
+   "chambre": "soc",
+   "id": "692fdfbc0437ac0245b82477"
+  },
+  {
+   "chambre": "soc",
+   "id": "683fe0966fab8d4927bf1faa"
+  },
+  {
+   "chambre": "soc",
+   "id": "67bebf4eab77563075a59464"
+  },
+  {
+   "chambre": "soc",
+   "id": "6819a1d3ea7b3f881e0af479"
+  },
+  {
+   "chambre": "soc",
+   "id": "68242d8eeaabb276d1616da1"
+  },
+  {
+   "chambre": "soc",
+   "id": "677e29927273c3590cec1107"
+  },
+  {
+   "chambre": "soc",
+   "id": "67bebf4aab77563075a5945e"
+  },
+  {
+   "chambre": "soc",
+   "id": "68f870e00274fc2d1f4a1315"
+  },
+  {
+   "chambre": "soc",
+   "id": "685ce25b0c5506317f3be850"
+  },
+  {
+   "chambre": "soc",
+   "id": "68d393600a396ba0a47473af"
+  },
+  {
+   "chambre": "cr",
+   "id": "68e4a36303dbcf05326f333f"
+  },
+  {
+   "chambre": "cr",
+   "id": "6926ab9e77bf00d0f5ea198e"
+  },
+  {
+   "chambre": "cr",
+   "id": "67e249e1cd9c4abd2c07a76b"
+  },
+  {
+   "chambre": "cr",
+   "id": "6788bd5ac79691c828ecdd56"
+  },
+  {
+   "chambre": "cr",
+   "id": "6842e9cd32810948d94b87f9"
+  },
+  {
+   "chambre": "cr",
+   "id": "67d286a1f79d05e49e360b1a"
+  },
+  {
+   "chambre": "cr",
+   "id": "68edddde0965287eb763676a"
+  },
+  {
+   "chambre": "cr",
+   "id": "692e885715321910675a84d5"
+  },
+  {
+   "chambre": "cr",
+   "id": "68f086038af7f48b3631e93d"
+  },
+  {
+   "chambre": "cr",
+   "id": "68df5a1b21a269c127203966"
+  },
+  {
+   "chambre": "cr",
+   "id": "67ecce9805aee137f36c3443"
+  },
+  {
+   "chambre": "cr",
+   "id": "67bd64bfaaa51f7544bbbc2b"
+  },
+  {
+   "chambre": "cr",
+   "id": "690c4b5f1f8a20b910ebb9f6"
+  },
+  {
+   "chambre": "cr",
+   "id": "694189e2c69a34cd2071dcaf"
+  },
+  {
+   "chambre": "cr",
+   "id": "68242e8aeaabb276d1616ded"
+  },
+  {
+   "chambre": "cr",
+   "id": "68e897e16d821fc8a3c65548"
+  },
+  {
+   "chambre": "cr",
+   "id": "68eddde10965287eb7636784"
+  },
+  {
+   "chambre": "cr",
+   "id": "6943a61575782d5f0684c29d"
+  },
+  {
+   "chambre": "cr",
+   "id": "67ecce9705aee137f36c343b"
+  },
+  {
+   "chambre": "cr",
+   "id": "68ef361e10fb86995ec6e974"
+  },
+  {
+   "chambre": "cr",
+   "id": "682c12fee0010b9bdbf13c41"
+  },
+  {
+   "chambre": "cr",
+   "id": "68eddddf0965287eb763676e"
+  },
+  {
+   "chambre": "cr",
+   "id": "681af7d10dfb1f09369ce24f"
+  },
+  {
+   "chambre": "cr",
+   "id": "67c7fa51d80e40890638ec99"
+  },
+  {
+   "chambre": "cr",
+   "id": "67aef6354a8ae34788da5fe9"
+  },
+  {
+   "chambre": "cr",
+   "id": "681af7ce0dfb1f09369ce23d"
+  },
+  {
+   "chambre": "cr",
+   "id": "67ac548691acc6fabdb2ce3d"
+  },
+  {
+   "chambre": "cr",
+   "id": "68a7fbc40b6e9dfcc423f28a"
+  },
+  {
+   "chambre": "cr",
+   "id": "67d91293c37f3fa02c8a1693"
+  },
+  {
+   "chambre": "cr",
+   "id": "67bd64bdaaa51f7544bbbc1d"
+  },
+  {
+   "chambre": "cr",
+   "id": "692e884615321910675a83ad"
+  },
+  {
+   "chambre": "cr",
+   "id": "6799ce07da62992b3320ce73"
+  },
+  {
+   "chambre": "cr",
+   "id": "6849128573d71a3e1cc31dc5"
+  },
+  {
+   "chambre": "cr",
+   "id": "69418a0ec69a34cd20720822"
+  },
+  {
+   "chambre": "cr",
+   "id": "67e249e2cd9c4abd2c07a777"
+  },
+  {
+   "chambre": "cr",
+   "id": "691c4c198b6588a4f898c83a"
+  },
+  {
+   "chambre": "cr",
+   "id": "691597fc5cc9fa7cae5ac6e9"
+  },
+  {
+   "chambre": "cr",
+   "id": "68d3964d930ad2af00666c48"
+  },
+  {
+   "chambre": "cr",
+   "id": "683005e6ceb4e14e4f68ceff"
+  },
+  {
+   "chambre": "cr",
+   "id": "6822d6d973e5caa2d8689e26"
+  },
+  {
+   "chambre": "cr",
+   "id": "6901c097748a422ad95510f8"
+  },
+  {
+   "chambre": "cr",
+   "id": "679cdc87d36c57592bc7e560"
+  },
+  {
+   "chambre": "cr",
+   "id": "6826db1e070c932a0b9d7ffe"
+  },
+  {
+   "chambre": "cr",
+   "id": "683005e6ceb4e14e4f68cf03"
+  },
+  {
+   "chambre": "cr",
+   "id": "67d3cafb2b60913386c85575"
+  },
+  {
+   "chambre": "cr",
+   "id": "6819a176ea7b3f881e0af3fb"
+  },
+  {
+   "chambre": "cr",
+   "id": "6814c4ee79ba9c25175f4c03"
+  },
+  {
+   "chambre": "cr",
+   "id": "679cdc87d36c57592bc7e55c"
+  },
+  {
+   "chambre": "cr",
+   "id": "6780cf68869f5f429b19173f"
+  },
+  {
+   "chambre": "cr",
+   "id": "685e9fd87ad6edfa58ef1829"
+  }
+ ]
+}

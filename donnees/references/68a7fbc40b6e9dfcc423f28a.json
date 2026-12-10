@@ -1,0 +1,31 @@
+{
+ "numero": "25-83.846",
+ "date": "2025-08-20",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2025-05-15",
+  "juridiction": "cour d'appel de Paris"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "cr",
+   "date": "2025-02-04",
+   "numero": "24-83.780"
+  }
+ ],
+ "articles": []
+}

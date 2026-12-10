@@ -1,0 +1,37 @@
+{
+ "numero": "23-18.066",
+ "date": "2025-11-19",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-03-07",
+  "juridiction": "cour d'appel d'Aix-en-Provence"
+ },
+ "visa": [
+  "article 32-1 du code de procédure civile",
+  "article 371-2 du code civil"
+ ],
+ "renvoi": "cour d'appel de Nîmes",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "32-1",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "371-2",
+   "texte": "code civil"
+  }
+ ]
+}

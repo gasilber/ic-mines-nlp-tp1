@@ -1,0 +1,38 @@
+{
+ "numero": "24-12.973",
+ "date": "2025-05-06",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-06-07",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles R. 1452-6 et R. 4152-8 du code du travail, dans leur rédaction antérieure au décret n° 2016-660 du 20 mai 2016"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "conseiller": 1,
+  "conseiller_referendaire": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "R. 1452-6",
+   "texte": "code du travail"
+  },
+  {
+   "article": "R. 4152-8",
+   "texte": "code du travail"
+  }
+ ]
+}

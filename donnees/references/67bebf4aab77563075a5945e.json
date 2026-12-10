@@ -1,0 +1,40 @@
+{
+ "numero": "23-23.755",
+ "date": "2025-02-26",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-10-26",
+  "juridiction": "Cour d'appel de Lyon"
+ },
+ "visa": [
+  "article 1134 du code civil, dans sa rédaction antérieure à l'ordonnance n° 2016-131 du 10 février 2016, l'annexe B et les avenants n° 35 du 10 février 2012 et n° 37 du 4 avril 2014 de la convention collective des cabinets d'experts-comptables et de commissaires aux comptes"
+ ],
+ "renvoi": "cour d'appel de Chambéry",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "soc",
+   "date": "2022-01-22",
+   "numero": "20-19.073"
+  }
+ ],
+ "articles": [
+  {
+   "article": "1134",
+   "texte": "code civil"
+  }
+ ]
+}

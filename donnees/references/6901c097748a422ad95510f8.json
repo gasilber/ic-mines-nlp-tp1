@@ -1,0 +1,32 @@
+{
+ "numero": "25-82.305",
+ "date": "2025-10-29",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2025-02-05",
+  "juridiction": "cour d'appel de Paris"
+ },
+ "visa": [
+  "article 197 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "197",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

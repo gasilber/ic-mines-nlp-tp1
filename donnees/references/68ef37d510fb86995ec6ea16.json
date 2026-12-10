@@ -1,0 +1,44 @@
+{
+ "numero": "23-23.544",
+ "date": "2025-10-15",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "annulation",
+ "attaquee": {
+  "date": "2023-11-16",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 430, 447 et 458 du code de procédure civile et l'article L. 121-2 du code de l'organisation judiciaire"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "430",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "447",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "458",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "L. 121-2",
+   "texte": "code de l'organisation judiciaire"
+  }
+ ]
+}

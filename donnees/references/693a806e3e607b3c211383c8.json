@@ -1,0 +1,34 @@
+{
+ "numero": "24-12.981",
+ "date": "2025-12-11",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-12-22",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 1103 du code civil"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1103",
+   "texte": "code civil"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "numero": "24-12.307",
+ "date": "2025-11-27",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-12-14",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [
+  "article 1134, alinéa 1er, du code civil, dans sa rédaction antérieure à celle issue de l'ordonnance n° 2016-131 du 10 février 2016"
+ ],
+ "renvoi": "cour d'appel de Aix-en-Provence",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1134",
+   "texte": "code civil"
+  }
+ ]
+}

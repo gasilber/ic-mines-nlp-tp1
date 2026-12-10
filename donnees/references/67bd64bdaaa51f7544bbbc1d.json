@@ -1,0 +1,44 @@
+{
+ "numero": "24-85.488",
+ "date": "2025-02-25",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-12",
+  "juridiction": "tribunal de police de Créteil"
+ },
+ "visa": [
+  "articles 133-4 du code pénal, 9, 9-2 et 530 du code de procédure pénale"
+ ],
+ "renvoi": "tribunal de police de Créteil",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "133-4",
+   "texte": "code pénal"
+  },
+  {
+   "article": "9",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "9-2",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "530",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

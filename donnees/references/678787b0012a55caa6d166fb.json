@@ -1,0 +1,34 @@
+{
+ "numero": "22-22.755",
+ "date": "2025-01-15",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-05-09",
+  "juridiction": "Cour d'appel de Pau"
+ },
+ "visa": [
+  "article 1360 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Toulouse",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1360",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

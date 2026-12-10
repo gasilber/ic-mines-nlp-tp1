@@ -1,0 +1,33 @@
+{
+ "numero": "24-14.494",
+ "date": "2025-11-27",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-02-13",
+  "juridiction": "Cour d'appel de Bordeaux"
+ },
+ "visa": [
+  "obligation pour le juge de ne pas dénaturer l'écrit qui lui est soumis"
+ ],
+ "renvoi": "cour d'appel de Bordeaux",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ2",
+   "date": "2022-07-07",
+   "numero": "21-10.049"
+  }
+ ],
+ "articles": []
+}

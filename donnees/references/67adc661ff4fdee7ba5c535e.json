@@ -1,0 +1,34 @@
+{
+ "numero": "23-21.136",
+ "date": "2025-02-13",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-05-15",
+  "juridiction": "Cour d'appel de Noumea"
+ },
+ "visa": [
+  "article 1792 du code civil, dans sa rédaction applicable en Nouvelle-Calédonie"
+ ],
+ "renvoi": "cour d'appel de Nouméa",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1792",
+   "texte": "code civil"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "numero": "23-16.944",
+ "date": "2025-03-05",
+ "chambre": "comm",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-03-23",
+  "juridiction": "Cour d'appel de Chambéry"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 3,
+  "conseiller_referendaire": 3,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

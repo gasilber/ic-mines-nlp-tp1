@@ -1,0 +1,37 @@
+{
+ "numero": "23-18.469",
+ "date": "2025-10-23",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-05-12",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 1643 du code civil",
+  "article L. 271-4 du code de la construction et de l'habitation"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1643",
+   "texte": "code civil"
+  },
+  {
+   "article": "L. 271-4",
+   "texte": "code de la construction et de l'habitation"
+  }
+ ]
+}

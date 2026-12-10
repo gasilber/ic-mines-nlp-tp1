@@ -1,0 +1,32 @@
+{
+ "numero": "24-10.232",
+ "date": "2025-09-17",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-02-07",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 30-3 du code civil"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "30-3",
+   "texte": "code civil"
+  }
+ ]
+}

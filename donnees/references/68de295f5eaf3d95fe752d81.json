@@ -1,0 +1,27 @@
+{
+ "numero": "22-24.252",
+ "date": "2025-10-02",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2022-12-01",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  1500
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

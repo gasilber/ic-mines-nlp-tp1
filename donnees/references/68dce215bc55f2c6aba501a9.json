@@ -1,0 +1,40 @@
+{
+ "numero": "24-14.654",
+ "date": "2025-10-01",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-04-13",
+  "juridiction": "Cour d'appel de Caen"
+ },
+ "visa": [
+  "articles L. 621-2, L. 622-24 et L. 626-27, III du code de commerce"
+ ],
+ "renvoi": "cour d'appel de Caen",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 621-2",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "L. 622-24",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "L. 626-27",
+   "texte": "code de commerce"
+  }
+ ]
+}

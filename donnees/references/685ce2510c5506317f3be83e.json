@@ -1,0 +1,40 @@
+{
+ "numero": "24-16.708",
+ "date": "2025-06-25",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-05",
+  "juridiction": "Cour d'appel de Douai"
+ },
+ "visa": [
+  "articles L. 743-23, R. 743-11 et R. 743-14 du CESEDA"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 743-23",
+   "texte": "CESEDA"
+  },
+  {
+   "article": "R. 743-11",
+   "texte": "CESEDA"
+  },
+  {
+   "article": "R. 743-14",
+   "texte": "CESEDA"
+  }
+ ]
+}

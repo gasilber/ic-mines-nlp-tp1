@@ -1,0 +1,33 @@
+{
+ "numero": "24-13.893",
+ "date": "2025-06-18",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2024-01-25",
+  "juridiction": "Cour d'appel de Metz"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "comm",
+   "date": "2022-05-25",
+   "numero": "19-24.470"
+  }
+ ],
+ "articles": []
+}

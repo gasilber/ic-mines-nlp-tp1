@@ -1,0 +1,43 @@
+{
+ "numero": "23-22.386",
+ "date": "2025-02-26",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "b",
+  "r"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-10-25",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 6-I, 7 et 8 de la LCEN, dans sa rédaction issue de la loi n° 2021-1109 du 24 août 2021"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "6-I",
+   "texte": "LCEN"
+  },
+  {
+   "article": "7",
+   "texte": "LCEN"
+  },
+  {
+   "article": "8",
+   "texte": "LCEN"
+  }
+ ]
+}

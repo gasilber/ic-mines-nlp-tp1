@@ -1,0 +1,45 @@
+{
+ "numero": "24-11.520",
+ "date": "2025-11-19",
+ "chambre": "comm",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-10-10",
+  "juridiction": "Cour d'appel de Pau"
+ },
+ "visa": [],
+ "renvoi": "cour d'appel de Bordeaux",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 5,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "comm",
+   "date": "1992-03-31",
+   "numero": "90-17.337"
+  },
+  {
+   "chambre": "comm",
+   "date": "1994-12-13",
+   "numero": "92-14.307"
+  },
+  {
+   "chambre": "comm",
+   "date": "2005-10-04",
+   "numero": "02-18.201"
+  }
+ ],
+ "articles": []
+}

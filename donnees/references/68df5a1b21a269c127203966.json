@@ -1,0 +1,97 @@
+{
+ "numero": "25-86.142",
+ "date": "2025-10-01",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "designation",
+ "attaquee": null,
+ "visa": [
+  "articles 380-1 à 380-15, 698-6, dernier alinéa, 706-16 et 706-17 du code de procédure pénale"
+ ],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "380-1",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-2",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-3",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-4",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-5",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-6",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-7",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-8",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-9",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-10",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-11",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-12",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-13",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-14",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "380-15",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "698-6",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "706-16",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "706-17",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

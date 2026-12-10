@@ -1,0 +1,32 @@
+{
+ "numero": "23-23.733",
+ "date": "2025-06-19",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-10-26",
+  "juridiction": "Cour d'appel de Nîmes"
+ },
+ "visa": [
+  "article 455 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Nîmes",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "455",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

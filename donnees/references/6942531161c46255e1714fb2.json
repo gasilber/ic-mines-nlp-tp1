@@ -1,0 +1,32 @@
+{
+ "numero": "23-16.430",
+ "date": "2025-12-17",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-03-24",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article L. 622-21 du code de commerce"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 622-21",
+   "texte": "code de commerce"
+  }
+ ]
+}

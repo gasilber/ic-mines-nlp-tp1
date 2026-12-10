@@ -1,0 +1,45 @@
+{
+ "numero": "23-18.694",
+ "date": "2025-04-30",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-05-11",
+  "juridiction": "Cour d'appel de Nîmes"
+ },
+ "visa": [
+  "articles 4, 5 et 954, alinéa 3, du code de procédure civile",
+  "article 625, alinéa 2, du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel d'Aix-en-Provence",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "4",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "5",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "954",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "625",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "numero": "25-81.638",
+ "date": "2025-05-21",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "nonlieu",
+ "attaquee": {
+  "date": "2025-02-03",
+  "juridiction": "cour d'appel d'Aix-en-Provence"
+ },
+ "visa": [
+  "article 606 du code de procédure pénale"
+ ],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "606",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

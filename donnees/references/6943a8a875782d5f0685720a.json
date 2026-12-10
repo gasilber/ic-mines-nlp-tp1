@@ -1,0 +1,53 @@
+{
+ "numero": "24-13.321",
+ "date": "2025-12-17",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-01-26",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "article 1338 du code civil, dans sa rédaction antérieure à celle issue de l'ordonnance n° 2016-131 du 10 février 2016",
+  "articles L. 121-18-1, L. 121-17 et L. 111-1, 1°, du code de la consommation, dans leur rédaction antérieure à celle issue de l'ordonnance n° 2016-301 du 14 mars 2016"
+ ],
+ "renvoi": "cour d'appel de Caen",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ1",
+   "date": "2024-01-24",
+   "numero": "21-20.691"
+  }
+ ],
+ "articles": [
+  {
+   "article": "1338",
+   "texte": "code civil"
+  },
+  {
+   "article": "L. 121-18-1",
+   "texte": "code de la consommation"
+  },
+  {
+   "article": "L. 121-17",
+   "texte": "code de la consommation"
+  },
+  {
+   "article": "L. 111-1",
+   "texte": "code de la consommation"
+  }
+ ]
+}

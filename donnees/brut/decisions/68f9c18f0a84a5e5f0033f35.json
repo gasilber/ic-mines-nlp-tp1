@@ -1,0 +1,59 @@
+{
+ "id": "68f9c18f0a84a5e5f0033f35",
+ "source": "jurinet",
+ "text": "CIV. 2 / EXPTS\n \n LC12\n \n \n \n COUR DE CASSATION\n ______________________\n \n \n Arrêt du 23 octobre 2025\n \n \n \n \n Rejet\n \n \n Mme MARTINEL, présidente\n \n \n \n Arrêt n° 1025 F-D\n \n Recours n° Z 25-60.037 \n \n \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E \n \n _________________________\n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n \n ARRÊT DE LA COUR DE CASSATION, DEUXIÈME CHAMBRE CIVILE, DU 23 OCTOBRE 2025\n \n M. [J] [X] [V], domicilié [Adresse 1], a formé le recours n° Z 25-60.037 en annulation d'une décision rendue le 12 novembre 2024 par l'assemblée générale des magistrats du siège de la cour d'appel de Besançon.\n \n Le dossier a été communiqué au procureur général.\n \n Sur le rapport de Mme Philippart, conseillère référendaire, après débats en l'audience publique du 3 septembre 2025 où étaient présentes Mme Martinel, présidente, Mme Philippart, conseillère référendaire rapporteure, Mme Isola, conseillère doyenne, et Mme Thomas, greffière de chambre,\n \n la deuxième chambre civile de la Cour de cassation, composée de la présidente et des conseillères précitées, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n Faits et procédure \n \n 1. M. [X] [V] a sollicité sa réinscription sur la liste des experts judiciaires de la cour d'appel de Besançon dans les spécialités interprétariat et traduction en langue arabe. \n \n 2. Par une décision du 12 novembre 2024, contre laquelle M. [X] [V] a formé un recours, l'assemblée générale des magistrats du siège de cette cour d'appel a rejeté sa demande au motif qu'à la suite de l'avis réservé de la commission de réinscription du 5 juillet 2024, le candidat n'a pas justifié avoir suivi une formation continue, conformément à la demande qui lui avait été faite en août 2024.\n \n Examen du grief\n \n Exposé du grief\n \n 3. M. [X] [V] fait valoir qu'il était en congés lorsque l'avis de la commission lui a été notifié et qu'il n'en a pris connaissance qu'en décembre 2024, à la lecture de la décision de refus de réinscription. Il indique avoir alors envoyé les pièces demandées au service des experts de la cour d'appel. M. [X] [V] s'excuse de cet oubli et rappelle ses douze années de pratique en qualité d'expert judiciaire.\n \n Réponse de la Cour \n \n 4. C'est par des motifs exempts d'erreur manifeste d'appréciation que l'assemblée générale, statuant au vu des pièces produites par M. [X] [V], qui ne pouvait, devant la Cour de cassation, compléter son dossier en considération de la motivation qu'il critique, a décidé de ne pas le réinscrire sur la liste des experts judiciaires de la cour d'appel.\n \n 5. Le grief ne peut, dès lors, être accueilli.\n \n PAR CES MOTIFS, la Cour :\n \n REJETTE le recours ;\n \n Ainsi fait et jugé par la Cour de cassation, deuxième chambre civile, et prononcé publiquement le vingt-trois octobre deux mille vingt-cinq par mise à disposition de l'arrêt au greffe de la Cour, les parties ayant été préalablement avisées dans les conditions prévues au deuxième alinéa de l'article 450 du code de procédure civile et signé par la présidente, la conseillère référendaire rapporteure et Mme Cathala, greffière présente lors de la mise à disposition.",
+ "chamber": "civ2",
+ "decision_date": "2025-10-23",
+ "decision_datetime": "2025-10-22T22:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:C201025",
+ "jurisdiction": "cc",
+ "number": "25-60.037",
+ "numbers": [
+  "25-60.037",
+  "25-60.037"
+ ],
+ "publication": [],
+ "solution": "rejet",
+ "type": "other",
+ "formation": "frh",
+ "update_date": "2025-11-03",
+ "update_datetime": "2025-11-03T19:30:52.811Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1161
+   }
+  ],
+  "moyens": [
+   {
+    "start": 1161,
+    "end": 2216
+   }
+  ],
+  "motivations": [
+   {
+    "start": 2216,
+    "end": 2643
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 2643,
+    "end": 3161
+   }
+  ]
+ },
+ "contested": null,
+ "forward": null,
+ "timeline": null,
+ "partial": false,
+ "visa": [],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

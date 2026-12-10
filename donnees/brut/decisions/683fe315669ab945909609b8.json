@@ -1,0 +1,76 @@
+{
+ "id": "683fe315669ab945909609b8",
+ "source": "jurinet",
+ "text": "CIV. 1\n \n IJ\n \n \n \n COUR DE CASSATION\n ______________________\n \n \n Arrêt du 4 juin 2025\n \n \n \n \n Non-lieu à statuer\n \n \n Mme CHAMPALAUNE, président\n \n \n \n Arrêt n° 405 F-D\n \n Pourvoi n° B 24-13.644 \n \n Aide juridictionnelle totale en demande\n au profit de M. [I] [U].\n Admission du bureau d'aide juridictionnelle\n près la Cour de cassation\n en date du 8 mars 2024.\n \n \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E \n \n _________________________\n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n ARRÊT DE LA COUR DE CASSATION, PREMIÈRE CHAMBRE CIVILE, DU 4 JUIN 2025\n \n M. [I] [U], actuellement hospitalisé à l'hôpital [2], [Adresse 1], a formé le pourvoi n° B 24-13.644 contre l'ordonnance rendue le 29 février 2024 par le premier président de la cour d'appel de Versailles, dans le litige l'opposant à l'hôpital [2], dont le siège est [Adresse 1], défendeur à la cassation.\n \n Le dossier a été communiqué au procureur général.\n \n Sur le rapport de Mme Kass-Danno, conseiller référendaire, les observations de la SCP Ricard, Bendel-Vasseur, Ghnassia, avocat de M. [U], de la SCP Melka-Prigent-Drusch, avocat de l'hôpital [2], et l'avis de Mme Mallet-Bricout, avocat général, après débats en l'audience publique du 8 avril 2025 où étaient présentes Mme Champalaune, président, Mme Kass-Danno, conseiller référendaire rapporteur, Mme Duval-Arnould, conseiller doyen, et Mme Tifratine, greffier de chambre,\n \n la première chambre civile de la Cour de cassation, composée des président et conseillers précités, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n Non-lieu à statuer sur le pourvoi n° B2413644\n \n 1. M. [U] s'est pourvu en cassation le 3 avril 2024 contre l'ordonnance rendue le 29 février 2024 par un premier président maintenant la mesure de soins sans consentement, sous la forme d'une hospitalisation complète, prise à son égard par le directeur de l'hôpital [2] en application de l'article L. 3212-1 du code de la santé publique. \n \n 2. Par une décision du 19 mars 2024, le directeur d'établissement a mis fin à la mesure de soins sans consentement dont bénéficiait M. [U]. \n \n 3. En conséquence, le pourvoi est devenu sans objet.\n \n PAR CES MOTIFS, la Cour :\n \n DIT n'y avoir lieu de statuer.\n \n Ainsi fait et jugé par la Cour de cassation, première chambre civile, et prononcé publiquement le quatre juin deux mille vingt-cinq par mise à disposition de l'arrêt au greffe de la Cour, les parties ayant été préalablement avisées dans les conditions prévues au deuxième alinéa de l'article 450 du code de procédure civile.",
+ "chamber": "civ1",
+ "decision_date": "2025-06-04",
+ "decision_datetime": "2025-06-03T22:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:C100405",
+ "jurisdiction": "cc",
+ "number": "24-13.644",
+ "numbers": [
+  "24-13.644"
+ ],
+ "publication": [],
+ "solution": "nonlieu",
+ "type": "other",
+ "formation": "frh",
+ "update_date": "2025-06-11",
+ "update_datetime": "2025-06-11T18:35:20.423Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1592
+   }
+  ],
+  "motivations": [
+   {
+    "start": 1592,
+    "end": 2186
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 2186,
+    "end": 2574
+   }
+  ]
+ },
+ "contested": {
+  "date": "2024-02-29",
+  "title": "Cour d'appel de Versailles\nA7",
+  "jurisdiction": "Cour d'appel de Versailles",
+  "chamber": "A7",
+  "solution": "Confirme la décision déférée dans toutes ses dispositions, à l'égard de toutes les parties au recours",
+  "number": "24/01068"
+ },
+ "forward": null,
+ "timeline": [
+  {
+   "date": "2024-02-29",
+   "title": "Cour d'appel de Versailles\nA7",
+   "jurisdiction": "Cour d'appel de Versailles",
+   "chamber": "A7",
+   "solution": "Confirme la décision déférée dans toutes ses dispositions, à l'égard de toutes les parties au recours",
+   "number": "24/01068"
+  },
+  {
+   "date": "2025-06-04",
+   "title": "Cour de cassation\nPremière chambre civile",
+   "jurisdiction": "Cour de cassation",
+   "chamber": "Première chambre civile",
+   "solution": "Non-lieu à statuer",
+   "number": "B2413644"
+  }
+ ],
+ "partial": false,
+ "visa": [],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

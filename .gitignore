@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.egg-info/
+correction/
+tp1-*.zip
+releve/
+RENDU_SPECS

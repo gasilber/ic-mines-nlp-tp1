@@ -1,0 +1,34 @@
+{
+ "numero": "23-18.533",
+ "date": "2025-04-03",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-04-13",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [
+  "article L. 113-8 du code des assurances"
+ ],
+ "renvoi": "cour d'appel d'Aix-en-Provence",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 113-8",
+   "texte": "code des assurances"
+  }
+ ]
+}

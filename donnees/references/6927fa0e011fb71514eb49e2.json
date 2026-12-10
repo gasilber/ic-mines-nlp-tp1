@@ -1,0 +1,52 @@
+{
+ "numero": "23-19.800",
+ "date": "2025-11-27",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-06-13",
+  "juridiction": "Cour d'appel de Versailles"
+ },
+ "visa": [
+  "articles 14 et 15 de la loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 5,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "2014-06-10",
+   "numero": "14-40.020"
+  },
+  {
+   "chambre": "civ3",
+   "date": "2021-01-21",
+   "numero": "19-22.219"
+  }
+ ],
+ "articles": [
+  {
+   "article": "14",
+   "texte": "loi n° 75-1334 du 31 décembre 1975"
+  },
+  {
+   "article": "15",
+   "texte": "loi n° 75-1334 du 31 décembre 1975"
+  }
+ ]
+}

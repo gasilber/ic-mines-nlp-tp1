@@ -1,0 +1,32 @@
+{
+ "numero": "24-19.212",
+ "date": "2025-10-22",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-06-25",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "article L. 653-2 du code de commerce"
+ ],
+ "renvoi": "cour d'appel de Rennes",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 653-2",
+   "texte": "code de commerce"
+  }
+ ]
+}

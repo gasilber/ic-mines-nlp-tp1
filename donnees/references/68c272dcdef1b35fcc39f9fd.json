@@ -1,0 +1,38 @@
+{
+ "numero": "23-21.203",
+ "date": "2025-09-11",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-06-06",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "article 2224 du code civil"
+ ],
+ "renvoi": "cour d'appel de Rennes",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "mi",
+   "date": "2024-07-19",
+   "numero": "22-18.729"
+  }
+ ],
+ "articles": [
+  {
+   "article": "2224",
+   "texte": "code civil"
+  }
+ ]
+}

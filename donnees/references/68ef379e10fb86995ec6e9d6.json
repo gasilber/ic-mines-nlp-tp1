@@ -1,0 +1,34 @@
+{
+ "numero": "24-14.951",
+ "date": "2025-10-15",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-06",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article L. 1233-4 du code du travail, dans sa version issue de la loi n° 2010-499 du 18 mai 2010 en vigueur du 20 mai 2010 au 8 août 2015, applicable au litige"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  150
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 1233-4",
+   "texte": "code du travail"
+  }
+ ]
+}

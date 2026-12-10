@@ -1,0 +1,34 @@
+{
+ "numero": "24-12.460",
+ "date": "2025-05-07",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-01-24",
+  "juridiction": "Cour d'appel de Riom"
+ },
+ "visa": [
+  "article L. 225-63 du code de commerce"
+ ],
+ "renvoi": "cour d'appel de Lyon",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 225-63",
+   "texte": "code de commerce"
+  }
+ ]
+}

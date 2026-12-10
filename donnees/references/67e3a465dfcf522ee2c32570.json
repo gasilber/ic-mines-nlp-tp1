@@ -1,0 +1,36 @@
+{
+ "numero": "23-23.857",
+ "date": "2025-03-26",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-18",
+  "juridiction": "Tribunal judiciaire de Draguignan"
+ },
+ "visa": [
+  "articles L. 214-169, V, du code monétaire et financier, dans sa rédaction issue de l'ordonnance n° 2017-1432 du 4 octobre 2017 et 1324 du code civil"
+ ],
+ "renvoi": "tribunal judiciaire de Draguignan",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 214-169",
+   "texte": "code monétaire et financier"
+  },
+  {
+   "article": "1324",
+   "texte": "code civil"
+  }
+ ]
+}

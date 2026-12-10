@@ -1,0 +1,32 @@
+{
+ "numero": "24-12.752",
+ "date": "2025-09-03",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-11-04",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article L. 742-5, 3°, du CESEDA, dans sa rédaction antérieure à celle issue de la loi n° 2023-1059 du 20 novembre 2023"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 742-5",
+   "texte": "CESEDA"
+  }
+ ]
+}

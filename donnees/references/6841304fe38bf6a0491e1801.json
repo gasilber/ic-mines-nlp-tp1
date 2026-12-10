@@ -1,0 +1,50 @@
+{
+ "numero": "23-19.921",
+ "date": "2025-06-05",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "irrecevabilite",
+ "attaquee": {
+  "date": "2023-06-15",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [
+  "articles 606, 607, 608 et 789, dans sa rédaction issue du décret n° 2019-1333 du 11 décembre 2019, du code de procédure civile"
+ ],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "2024-10-17",
+   "numero": "22-20.223"
+  }
+ ],
+ "articles": [
+  {
+   "article": "606",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "607",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "608",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "789",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

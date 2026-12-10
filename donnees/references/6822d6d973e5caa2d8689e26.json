@@ -1,0 +1,49 @@
+{
+ "numero": "24-81.666",
+ "date": "2025-05-13",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-08",
+  "juridiction": "cour d'appel de Colmar"
+ },
+ "visa": [
+  "articles 132-19 et 132-25 du code pénal, 464-2 du code de procédure pénale",
+  "articles L. 480-5 du code de l'urbanisme et 593 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Colmar",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "132-19",
+   "texte": "code pénal"
+  },
+  {
+   "article": "132-25",
+   "texte": "code pénal"
+  },
+  {
+   "article": "464-2",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "L. 480-5",
+   "texte": "code de l'urbanisme"
+  },
+  {
+   "article": "593",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

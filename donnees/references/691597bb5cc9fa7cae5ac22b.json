@@ -1,0 +1,44 @@
+{
+ "numero": "24-10.959",
+ "date": "2025-11-13",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-12-21",
+  "juridiction": "Cour d'appel de Lyon"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 5,
+  "avocat_general": 2,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "2022-11-30",
+   "numero": "21-16.404"
+  },
+  {
+   "chambre": "mi",
+   "date": "2024-07-19",
+   "numero": "20-23.527"
+  },
+  {
+   "chambre": "mi",
+   "date": "2024-07-19",
+   "numero": "22-18.729"
+  }
+ ],
+ "articles": []
+}

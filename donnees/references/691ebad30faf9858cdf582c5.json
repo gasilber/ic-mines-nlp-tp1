@@ -1,0 +1,47 @@
+{
+ "numero": "22-17.442",
+ "date": "2025-11-20",
+ "chambre": "civ2",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-05-04",
+  "juridiction": "Cour d'appel d'Orléans"
+ },
+ "visa": [
+  "article L. 311-3, 2°, du code de l'organisation judiciaire, l'article 19 de la loi n° 71-1130 du 31 décembre 1971, l'article 25 de la loi n° 91-647 du 10 juillet 1991 et l'article 78 du décret n° 2020-1717 du 28 décembre 2020"
+ ],
+ "renvoi": "cour d'appel de Bourges",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 3,
+  "conseiller_referendaire": 5,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 311-3",
+   "texte": "code de l'organisation judiciaire"
+  },
+  {
+   "article": "19",
+   "texte": "loi n° 71-1130 du 31 décembre 1971"
+  },
+  {
+   "article": "25",
+   "texte": "loi n° 91-647 du 10 juillet 1991"
+  },
+  {
+   "article": "78",
+   "texte": "décret n° 2020-1717 du 28 décembre 2020"
+  }
+ ]
+}

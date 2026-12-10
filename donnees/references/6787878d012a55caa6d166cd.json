@@ -1,0 +1,40 @@
+{
+ "numero": "23-19.653",
+ "date": "2025-01-15",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-07-06",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article L. 625-8 du code de commerce, rendu applicable à la liquidation judiciaire par l'article L. 641-14, alinéa 1er, du même code et l'article L. 3253-16, 2° du code du travail"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 625-8",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "L. 641-14",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "L. 3253-16",
+   "texte": "code du travail"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "numero": "23-15.719",
+ "date": "2025-09-25",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-02-15",
+  "juridiction": "Tribunal judiciaire de Strasbourg"
+ },
+ "visa": [
+  "article 3 de l'ordonnance n° 2020-505 du 2 mai 2020 et l'article 4 du décret n° 2020-1807 du 30 décembre 2020, le premier dans sa rédaction issue de l'ordonnance n° 2020-1553 du 9 décembre 2020, le second dans sa rédaction antérieure au décret n° 2022-568 du 15 avril 2022, applicables au litige"
+ ],
+ "renvoi": "tribunal judiciaire de Mulhouse",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "3",
+   "texte": "ordonnance n° 2020-505 du 2 mai 2020"
+  },
+  {
+   "article": "4",
+   "texte": "décret n° 2020-1807 du 30 décembre 2020"
+  }
+ ]
+}

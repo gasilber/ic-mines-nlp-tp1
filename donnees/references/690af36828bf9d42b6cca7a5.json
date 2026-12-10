@@ -1,0 +1,42 @@
+{
+ "numero": "24-16.388",
+ "date": "2025-11-05",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-04-11",
+  "juridiction": "Cour d'appel de Grenoble"
+ },
+ "visa": [
+  "articles 2048, 2049 et 2051 du code civil"
+ ],
+ "renvoi": "cour d'appel de Lyon",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "2048",
+   "texte": "code civil"
+  },
+  {
+   "article": "2049",
+   "texte": "code civil"
+  },
+  {
+   "article": "2051",
+   "texte": "code civil"
+  }
+ ]
+}

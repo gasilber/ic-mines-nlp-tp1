@@ -1,0 +1,32 @@
+{
+ "numero": "22-20.775",
+ "date": "2025-01-16",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-06-24",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [
+  "article 910-2 du code de procédure civile, dans sa rédaction issue du décret n° 2022-245 du 25 février 2022"
+ ],
+ "renvoi": "cour d'appel d'Aix-en-Provence",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "910-2",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

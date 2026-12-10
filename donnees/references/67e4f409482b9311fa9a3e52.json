@@ -1,0 +1,38 @@
+{
+ "numero": "22-23.285",
+ "date": "2025-03-27",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-11-09",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 145 et 493 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "145",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "493",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

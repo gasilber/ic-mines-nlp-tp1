@@ -1,0 +1,38 @@
+{
+ "numero": "25-80.059",
+ "date": "2025-11-04",
+ "chambre": "cr",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-11-06",
+  "juridiction": "cour d'appel d'Angers"
+ },
+ "visa": [
+  "articles 170 et 173 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Poitiers",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 6,
+  "conseiller_referendaire": 3,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "170",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "173",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

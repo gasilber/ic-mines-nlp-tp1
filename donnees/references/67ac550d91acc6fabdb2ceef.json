@@ -1,0 +1,34 @@
+{
+ "numero": "23-12.705",
+ "date": "2025-02-12",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-12-13",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "article 1134 du code civil dans sa rédaction antérieure à l'ordonnance n°2016-131 du 10 février 2016"
+ ],
+ "renvoi": "cour d'appel d'Angers",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1134",
+   "texte": "code civil"
+  }
+ ]
+}

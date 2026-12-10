@@ -1,0 +1,39 @@
+{
+ "numero": "23-22.755",
+ "date": "2025-03-12",
+ "chambre": "soc",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-29",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [
+  "articles L. 1233-72 du code du travail, dans sa rédaction antérieure à la loi n° 2020-1576 du 14 décembre 2020, et R. 1233-32 du même code"
+ ],
+ "renvoi": "cour d'appel d'Aix-en-Provence",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 5,
+  "conseiller_referendaire": 3,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 1233-72",
+   "texte": "code du travail"
+  },
+  {
+   "article": "R. 1233-32",
+   "texte": "code du travail"
+  }
+ ]
+}

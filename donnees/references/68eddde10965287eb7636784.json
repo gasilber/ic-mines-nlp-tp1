@@ -1,0 +1,45 @@
+{
+ "numero": "25-80.632",
+ "date": "2025-10-14",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2025-01-09",
+  "juridiction": "cour d'appel de Versailles"
+ },
+ "visa": [
+  "articles 174 et 706-58 du code de procédure pénale",
+  "articles 161-1 et 171 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Versailles",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "174",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "706-58",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "161-1",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "171",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

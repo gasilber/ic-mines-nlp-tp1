@@ -1,0 +1,34 @@
+{
+ "numero": "24-11.590",
+ "date": "2025-11-06",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-20",
+  "juridiction": "Cour d'appel de Bastia"
+ },
+ "visa": [
+  "article 4 du code civil"
+ ],
+ "renvoi": "cour d'appel de Nîmes",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "4",
+   "texte": "code civil"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "numero": "24-15.996",
+ "date": "2025-10-15",
+ "chambre": "civ1",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-18",
+  "juridiction": "Cour nationale de discipline des commissaires de justice"
+ },
+ "visa": [
+  "article 17, alinéa 1er, de l'ordonnance n° 2022-544 du 13 avril 2022"
+ ],
+ "renvoi": "Cour nationale de discipline des commissaires de justice",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 2,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "17",
+   "texte": "ordonnance n° 2022-544 du 13 avril 2022"
+  }
+ ]
+}

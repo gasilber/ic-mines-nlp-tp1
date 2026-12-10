@@ -1,0 +1,34 @@
+{
+ "numero": "24-15.616",
+ "date": "2025-11-13",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-21",
+  "juridiction": "Cour d'appel d'Amiens"
+ },
+ "visa": [
+  "article 1147 du code civil, dans sa rédaction antérieure à celle issue de l'ordonnance n° 2016-131 du 10 février 2016"
+ ],
+ "renvoi": "cour d'appel de Reims",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1147",
+   "texte": "code civil"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "numero": "24-12.793",
+ "date": "2025-11-19",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-12-19",
+  "juridiction": "Cour d'appel de Grenoble"
+ },
+ "visa": [
+  "article 1240 du code civil"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1240",
+   "texte": "code civil"
+  }
+ ]
+}

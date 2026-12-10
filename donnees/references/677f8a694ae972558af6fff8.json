@@ -1,0 +1,29 @@
+{
+ "numero": "22-13.911",
+ "date": "2025-01-09",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2021-12-07",
+  "juridiction": "Cour d'appel de Montpellier"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 5,
+  "conseiller_referendaire": 6,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

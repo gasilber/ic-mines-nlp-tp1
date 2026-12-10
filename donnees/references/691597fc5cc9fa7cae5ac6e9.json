@@ -1,0 +1,40 @@
+{
+ "numero": "24-83.552",
+ "date": "2025-11-13",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-05-14",
+  "juridiction": "cour d'appel de Grenoble"
+ },
+ "visa": [
+  "articles 131-21 du code pénal, 99 et 593 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Chambéry",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "131-21",
+   "texte": "code pénal"
+  },
+  {
+   "article": "99",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "593",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

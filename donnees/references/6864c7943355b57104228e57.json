@@ -1,0 +1,37 @@
+{
+ "numero": "23-13.065",
+ "date": "2025-07-02",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-02-23",
+  "juridiction": "Cour d'appel de Dijon"
+ },
+ "visa": [
+  "article 860, alinéas 1 à 3, du code civil, dans sa rédaction antérieure à celle issue de la loi n° 2006-728 du 23 juin 2006",
+  "article 856 du code civil, dans sa rédaction antérieure à celle issue de la loi n° 2006-728 du 23 juin 2006"
+ ],
+ "renvoi": "cour d'appel de Dijon",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "860",
+   "texte": "code civil"
+  },
+  {
+   "article": "856",
+   "texte": "code civil"
+  }
+ ]
+}

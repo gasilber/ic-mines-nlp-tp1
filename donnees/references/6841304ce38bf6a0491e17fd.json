@@ -1,0 +1,25 @@
+{
+ "numero": "23-20.180",
+ "date": "2025-06-05",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "irrecevabilite",
+ "attaquee": {
+  "date": "2022-12-16",
+  "juridiction": "Tribunal de proximité de Molsheim"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

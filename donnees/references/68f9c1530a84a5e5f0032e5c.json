@@ -1,0 +1,42 @@
+{
+ "numero": "23-13.490",
+ "date": "2025-10-23",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-01-18",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 1214 du code civil, dans sa rédaction antérieure à celle issue de l'ordonnance n° 2016-131 du 10 février 2016, et L. 121-12 du code des assurances"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ1",
+   "date": "1971-03-24",
+   "numero": "70-10.185"
+  }
+ ],
+ "articles": [
+  {
+   "article": "1214",
+   "texte": "code civil"
+  },
+  {
+   "article": "L. 121-12",
+   "texte": "code des assurances"
+  }
+ ]
+}

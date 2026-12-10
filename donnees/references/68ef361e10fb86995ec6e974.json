@@ -1,0 +1,45 @@
+{
+ "numero": "24-86.904",
+ "date": "2025-10-15",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-09-17",
+  "juridiction": "cour d'appel de Fort-de-France"
+ },
+ "visa": [
+  "article 6, § 3, de la Convention européenne des droits de l'homme",
+  "articles 18 et 21 du Traité sur le fonctionnement de l'Union européenne et 593 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Fort-de-France",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "6",
+   "texte": "Convention européenne des droits de l'homme"
+  },
+  {
+   "article": "18",
+   "texte": "Traité sur le fonctionnement de l'Union européenne"
+  },
+  {
+   "article": "21",
+   "texte": "Traité sur le fonctionnement de l'Union européenne"
+  },
+  {
+   "article": "593",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

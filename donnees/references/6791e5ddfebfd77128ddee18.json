@@ -1,0 +1,29 @@
+{
+ "numero": "23-14.887",
+ "date": "2025-01-23",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-02-09",
+  "juridiction": "Cour d'appel de Pau"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 7,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

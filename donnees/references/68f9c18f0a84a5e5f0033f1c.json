@@ -1,0 +1,29 @@
+{
+ "numero": "25-60.132",
+ "date": "2025-10-23",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "annulation",
+ "attaquee": null,
+ "visa": [
+  "article 2, IV, de la loi du 29 juin 1971"
+ ],
+ "renvoi": "aucune",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "2",
+   "texte": "loi du 29 juin 1971"
+  }
+ ]
+}

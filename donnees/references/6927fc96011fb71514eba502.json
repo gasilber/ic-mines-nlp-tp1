@@ -1,0 +1,33 @@
+{
+ "numero": "23-19.409",
+ "date": "2025-11-27",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-06-06",
+  "juridiction": "Cour d'appel d'Aix en Provence"
+ },
+ "visa": [
+  "article 4 du code de procédure civile",
+  "article 4 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel d'Aix-en-Provence",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "4",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

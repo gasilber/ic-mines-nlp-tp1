@@ -1,0 +1,35 @@
+{
+ "numero": "23-15.795",
+ "date": "2025-12-04",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-03-21",
+  "juridiction": "Cour d'appel d'Amiens"
+ },
+ "visa": [
+  "article L. 242-1, alinéa 1er, du code de la sécurité sociale, dans ses rédactions successivement applicables à la date d'exigibilité des cotisations litigieuses",
+  "obligation pour le juge de ne pas dénaturer l'écrit qui lui est soumis"
+ ],
+ "renvoi": "cour d'appel d'Amiens",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 242-1",
+   "texte": "code de la sécurité sociale"
+  }
+ ]
+}

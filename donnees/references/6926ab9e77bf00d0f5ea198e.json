@@ -1,0 +1,46 @@
+{
+ "numero": "24-86.731",
+ "date": "2025-11-26",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-10-24",
+  "juridiction": "cour d'appel de Reims"
+ },
+ "visa": [
+  "articles 132-1 et 132-20 et 593 du code de procédure pénale"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "cr",
+   "date": "2021-11-04",
+   "numero": "20-81.137"
+  }
+ ],
+ "articles": [
+  {
+   "article": "132-1",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "132-20",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "593",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

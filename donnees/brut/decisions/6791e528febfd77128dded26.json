@@ -1,0 +1,72 @@
+{
+ "id": "6791e528febfd77128dded26",
+ "source": "jurinet",
+ "text": "CIV. 3\n \n FC\n \n \n \n COUR DE CASSATION\n ______________________\n \n \n Audience publique du 23 janvier 2025\n \n \n \n \n Rabat Rejet non spécialement motivé\n \n \n Mme TEILLER, président\n \n \n \n Arrêt n° 71 F-D\n \n Pourvoi n° B 22-21.870 \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E \n \n _________________________\n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n ARRÊT DE LA COUR DE CASSATION, TROISIÈME CHAMBRE CIVILE, DU 23 JANVIER 2025\n \n La troisième chambre civile de la Cour de cassation s'est saisie d'office le 21 octobre 2024 en vue du rabat de sa décision n° 10482 F prononcée le 12 septembre 2024 sur le pourvoi n° B 22-21.870 en cassation du jugement rendu le 17 décembre 2021 par le tribunal judiciaire de Perpignan (juge des contentieux de la protection) dans l'affaire opposant Mme [M] [R] épouse [Y], domiciliée [Adresse 2], à Mme [S] [V], domiciliée [Adresse 1].\n \n Le dossier a été communiqué au procureur général.\n \n Les parties ont été avisées.\n \n Sur le rapport de Mme Grall, conseiller, les observations de la SCP Krivine et Viaud, avocat de Mme [R], de la SCP Boutet et Hourdeaux, avocat de Mme [V], et l'avis de Mme Morel-Coujard, avocat général, après débats en l'audience publique du 7 janvier 2025 où étaient présents Mme Teiller, président, Mme Grall, conseiller rapporteur, Mme Proust, conseiller doyen, et Mme Maréville, greffier de chambre,\n \n la troisième chambre civile de la Cour de cassation, composée des président et conseillers précités, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n 1. La Cour de cassation a rendu le 12 septembre 2024 une décision de rejet non spécialement motivé n° 10482 F sur le pourvoi n° B 22-21.870 formé par Mme [R] contre le jugement rendu le 17 décembre 2021 par le juge des contentieux de la protection du tribunal judiciaire de Perpignan, alors qu'elle aurait dû rendre une décision d'irrecevabilité en application des articles 40 et 605 du code de procédure civile et de l'article R. 211-3-1 du code de l'organisation judiciaire.\n \n 2. Il convient donc de rabattre la décision et statuer à nouveau dans les termes suivants :\n \n « Conformément à l'article 1014, alinéa 1er, du code de procédure civile, il n'y a pas lieu de statuer par une décision spécialement motivée sur le pourvoi qui n'est pas recevable en application des articles 40 et 605 du code de procédure civile et de l'article R. 211-3-1 du code de l'organisation judiciaire.»\n \n PAR CES MOTIFS, la Cour :\n \n RABAT la décision de rejet non spécialement motivé n° 10482 F rendue le 12 septembre 2024 et, statuant à nouveau :\n \n DÉCLARE IRRECEVABLE le pourvoi ;\n \n Condamne Mme [R] aux dépens ;\n \n En application de l'article 700 du code de procédure civile, rejette la demande formée par Mme [R] ; \n \n Laisse les dépens afférents à l'instance en rabat d'arrêt à la charge du Trésor public ;\n \n Dit le présent arrêt sera transcrit en marge ou à la suite de la décision rabattue ;\n \n Dit que sur les diligences du procureur général près la Cour de cassation, le présent arrêt sera transmis pour être transcrit en marge ou à la suite du jugement rendu le 17 décembre 2021 par le juge des contentieux de la protection du tribunal du judiciaire de Perpignan ;\n \n \n \n \n \n Ainsi fait et jugé par la Cour de cassation, troisième chambre civile, et prononcé par le président en son audience publique du vingt-trois janvier deux mille vingt-cinq.",
+ "chamber": "civ3",
+ "decision_date": "2025-01-23",
+ "decision_datetime": "2025-01-22T23:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:C300071",
+ "jurisdiction": "cc",
+ "number": "22-21.870",
+ "numbers": [
+  "22-21.870"
+ ],
+ "publication": [],
+ "solution": "rabat",
+ "type": "arret",
+ "formation": "frh",
+ "update_date": "2025-01-27",
+ "update_datetime": "2025-01-27T18:30:24.473Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1551
+   }
+  ],
+  "motivations": [
+   {
+    "start": 1551,
+    "end": 2444
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 2444,
+    "end": 3400
+   }
+  ]
+ },
+ "contested": {
+  "date": "2021-12-17",
+  "title": "Tribunal judiciaire de Perpignan",
+  "jurisdiction": "Tribunal judiciaire de Perpignan",
+  "number": "21/01332"
+ },
+ "forward": null,
+ "timeline": [
+  {
+   "date": "2021-12-17",
+   "title": "Tribunal judiciaire de Perpignan",
+   "jurisdiction": "Tribunal judiciaire de Perpignan",
+   "number": "21/01332"
+  },
+  {
+   "date": "2025-01-23",
+   "title": "Cour de cassation\nTroisième chambre civile",
+   "jurisdiction": "Cour de cassation",
+   "chamber": "Troisième chambre civile",
+   "solution": "Rabat",
+   "number": "B2221870"
+  }
+ ],
+ "partial": false,
+ "visa": [],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

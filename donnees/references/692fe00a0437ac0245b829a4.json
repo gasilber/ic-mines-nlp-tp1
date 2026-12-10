@@ -1,0 +1,45 @@
+{
+ "numero": "24-16.962",
+ "date": "2025-12-03",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-05-07",
+  "juridiction": "Cour d'appel de Rennes"
+ },
+ "visa": [
+  "article 455 du code de procédure civile",
+  "article L. 134-1 du code de commerce",
+  "article 455 du code de procédure civile",
+  "article L. 134-3 du code de commerce"
+ ],
+ "renvoi": "cour d'appel de Rennes",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "455",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "L. 134-1",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "L. 134-3",
+   "texte": "code de commerce"
+  }
+ ]
+}

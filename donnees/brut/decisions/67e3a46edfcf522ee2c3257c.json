@@ -1,0 +1,92 @@
+{
+ "id": "67e3a46edfcf522ee2c3257c",
+ "source": "jurinet",
+ "text": "COMM.\n \n HM\n \n \n \n COUR DE CASSATION\n ______________________\n \n \n Audience publique du 26 mars 2025\n \n \n \n \n Rejet\n \n \n Mme SCHMIDT, conseiller doyen\n faisant fonction de président\n \n \n \n Arrêt n° 166 F-D\n \n Pourvoi n° K 24-12.203 \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E \n \n _________________________\n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n ARRÊT DE LA COUR DE CASSATION, CHAMBRE COMMERCIALE, FINANCIÈRE ET ÉCONOMIQUE, DU 26 MARS 2025\n \n M. [Y] [P], domicilié [Adresse 2], a formé le pourvoi n° K 24-12.203 contre l'arrêt rendu le 12 décembre 2023 par la cour d'appel de Poitiers (2e chambre civile), dans le litige l'opposant à la société EKIP', société d'exercice libéral à responsabilité limitée, dont le siège est [Adresse 1], en la personne de Mme [G] [S], prise en qualité de liquidateur à la liquidation judiciaire de la société [Y] [P] et associés. défenderesse à la cassation.\n \n Le demandeur invoque, à l'appui de son pourvoi, un moyen de cassation.\n \n Le dossier a été communiqué au procureur général.\n \n Sur le rapport de Mme Brahic-Lambrey, conseiller référendaire, les observations de la SCP Gaschignard, Loiseau et Massignon, avocat de M. [P], de la SAS Hannotin Avocats, avocat de la société EKIP', ès qualités, et l'avis de Mme Henry, avocat général, après débats en l'audience publique du 4 février 2025 où étaient présents Mme Schmidt, conseiller doyen faisant fonction de président, Mme Brahic-Lambrey, conseiller référendaire rapporteur, Mme Guillou, et Mme Sezer, greffier de chambre,\n \n la chambre commerciale, financière et économique de la Cour de cassation, composée des président et conseillers précités, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n Faits et procédure \n \n 1. Selon l'arrêt attaqué (Poitiers, 12 décembre 2023), le 18 janvier 2022, la société [Y] [P] et associés, ayant pour dirigeant M. [P], a été mise en liquidation judiciaire. \n \n 2. La société Ekip, désignée liquidateur, a assigné M. [P] en responsabilité pour insuffisance d'actif.\n \n Examen du moyen\n \n Sur le moyen, pris en sa seconde branche\n \n 3. En application de l'article 1014, alinéa 2, du code de procédure civile, il n'y a pas lieu de statuer par une décision spécialement motivée sur ce grief qui n'est manifestement pas de nature à entraîner la cassation.\n \n Sur le moyen, pris en sa première branche\n \n Enoncé du moyen \n \n 4. M. [P] fait grief à l'arrêt de le condamner à payer à titre provisionnel la somme de 500 000 euros au titre de sa responsabilité pour insuffisance d'actif de la société [P] et associés, alors « qu'une condamnation à supporter tout ou partie de l'insuffisance d'actif d'une société en liquidation judiciaire suppose que l'insuffisance d'actif soit certaine au jour où le juge statue, même si le chiffrage exact de cette insuffisance n'est pas requis ; qu'en retenant, en présence d'un passif non vérifié et d'un actif ni réalisé ni même évalué, qu'il y avait lieu de retenir que M. [P] était responsable d'une insuffisance d'actif et qu'il y avait lieu de le condamner à verser une \n provision de 500 000 euros au seul motif qu'il faisait valoir qu'il était improbable que l'insuffisance d'actif, si elle existe, excède ce montant, la cour d'appel s'est prononcée par des motifs impropres à établir une insuffisance d'actif certaine à hauteur de ce montant et a privé sa décision de base légale au regard de l'article L. 651-2 du code de commerce. »\n \n Réponse de la Cour\n \n Recevabilité du moyen \n \n 5. La société Ekip, ès qualités, conteste la recevabilité du moyen et soutient qu'il est nouveau et contraire aux écritures de M. [P].\n \n 6. M. [P], qui a indiqué, dans ses conclusions d'appel, que l'insuffisance d'actif ne pourrait excéder vraisemblablement plus de 500 000 euros de sorte que son éventuelle condamnation au titre de sa responsabilité ne pourrait dépasser ce montant, n'est pas recevable à présenter, devant la Cour de cassation, un moyen qui, déniant l'existence d'une insuffisance d'actif, est contraire à ses propres écritures. \n \n 7. Le moyen est irrecevable.\n \n PAR CES MOTIFS, la Cour :\n \n REJETTE le pourvoi ;\n \n Condamne M. [P] aux dépens ;\n \n En application de l'article 700 du code de procédure civile, rejette la demande de M. [P] et le condamne à payer à la société Ekip', en qualité de liquidateur de la société [Y] [P] et associés, la somme de 3 000 euros ;\n \n Ainsi fait et jugé par la Cour de cassation, chambre commerciale, financière et économique, et prononcé par le président en son audience publique du vingt-six mars deux mille vingt-cinq.",
+ "chamber": "comm",
+ "decision_date": "2025-03-26",
+ "decision_datetime": "2025-03-25T23:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:CO00166",
+ "jurisdiction": "cc",
+ "number": "24-12.203",
+ "numbers": [
+  "24-12.203"
+ ],
+ "publication": [],
+ "solution": "rejet",
+ "type": "other",
+ "formation": "frh",
+ "update_date": "2025-03-30",
+ "update_datetime": "2025-03-30T17:31:23.486Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1737
+   }
+  ],
+  "expose": [
+   {
+    "start": 1737,
+    "end": 2045
+   }
+  ],
+  "moyens": [
+   {
+    "start": 2045,
+    "end": 2105
+   },
+   {
+    "start": 2328,
+    "end": 3451
+   }
+  ],
+  "motivations": [
+   {
+    "start": 3451,
+    "end": 4083
+   },
+   {
+    "start": 2105,
+    "end": 2328
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 4083,
+    "end": 4578
+   }
+  ]
+ },
+ "contested": {
+  "date": "2023-12-12",
+  "title": "Cour d'appel de Poitiers",
+  "jurisdiction": "Cour d'appel de Poitiers",
+  "number": "22/02466"
+ },
+ "forward": null,
+ "timeline": [
+  {
+   "date": "2023-12-12",
+   "title": "Cour d'appel de Poitiers",
+   "jurisdiction": "Cour d'appel de Poitiers",
+   "number": "22/02466"
+  },
+  {
+   "date": "2025-03-26",
+   "title": "Cour de cassation\nChambre commerciale financière et économique",
+   "jurisdiction": "Cour de cassation",
+   "chamber": "Chambre commerciale financière et économique",
+   "solution": "Rejet",
+   "number": "K2412203"
+  }
+ ],
+ "partial": false,
+ "visa": [],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

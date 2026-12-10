@@ -1,0 +1,52 @@
+{
+ "numero": "25-60.142",
+ "date": "2025-10-09",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2025-05-14",
+  "juridiction": "Tribunal judiciaire d'Auch"
+ },
+ "visa": [
+  "articles 9 et 50 du Traité de l'Union européenne, les articles 20 à 22 du Traité sur le fonctionnement de l'Union européenne et l'article 39 de la charte des droits fondamentaux de l'Union européenne"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "9",
+   "texte": "Traité de l'Union européenne"
+  },
+  {
+   "article": "50",
+   "texte": "Traité de l'Union européenne"
+  },
+  {
+   "article": "20",
+   "texte": "Traité sur le fonctionnement de l'Union européenne"
+  },
+  {
+   "article": "21",
+   "texte": "Traité sur le fonctionnement de l'Union européenne"
+  },
+  {
+   "article": "22",
+   "texte": "Traité sur le fonctionnement de l'Union européenne"
+  },
+  {
+   "article": "39",
+   "texte": "charte des droits fondamentaux de l'Union européenne"
+  }
+ ]
+}

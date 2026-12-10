@@ -1,0 +1,29 @@
+{
+ "numero": "23-11.527",
+ "date": "2025-03-20",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2022-10-26",
+  "juridiction": "Cour d'appel de Toulouse"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 4,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

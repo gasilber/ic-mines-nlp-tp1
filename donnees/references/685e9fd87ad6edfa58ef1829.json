@@ -1,0 +1,32 @@
+{
+ "numero": "25-80.094",
+ "date": "2025-06-24",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-09-12",
+  "juridiction": "tribunal de police de Paris"
+ },
+ "visa": [
+  "article 527 du code de procédure pénale"
+ ],
+ "renvoi": "tribunal de police de Paris",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "527",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

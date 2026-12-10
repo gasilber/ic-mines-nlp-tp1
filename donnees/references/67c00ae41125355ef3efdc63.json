@@ -1,0 +1,43 @@
+{
+ "numero": "23-13.290",
+ "date": "2025-02-27",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-01-12",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 954, alinéas 2 et 3, du code de procédure civile, dans leur rédaction issue du décret n° 2017-891 du 6 mai 2017"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ1",
+   "date": "2021-11-24",
+   "numero": "20-14.277"
+  },
+  {
+   "chambre": "civ2",
+   "date": "2023-06-29",
+   "numero": "22-14.432"
+  }
+ ],
+ "articles": [
+  {
+   "article": "954",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

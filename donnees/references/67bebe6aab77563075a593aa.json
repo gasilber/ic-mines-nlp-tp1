@@ -1,0 +1,32 @@
+{
+ "numero": "24-12.254",
+ "date": "2025-02-26",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-12-24",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 6, § 1, de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "6",
+   "texte": "Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+  }
+ ]
+}

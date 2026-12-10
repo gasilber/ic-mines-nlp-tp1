@@ -1,0 +1,40 @@
+{
+ "numero": "23-10.408",
+ "date": "2025-06-12",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2022-10-11",
+  "juridiction": "Cour d'appel de Rouen"
+ },
+ "visa": [
+  "articles 375-1, alinéas 1 à 3, du code civil, 1189, alinéa 1er, et 1193, alinéa 1er, du code de procédure civile"
+ ],
+ "renvoi": null,
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "375-1",
+   "texte": "code civil"
+  },
+  {
+   "article": "1189",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "1193",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

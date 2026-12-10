@@ -1,0 +1,36 @@
+{
+ "numero": "24-17.265",
+ "date": "2025-09-10",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-05-07",
+  "juridiction": "Cour d'appel de Versailles"
+ },
+ "visa": [
+  "articles L. 624-2, dans sa rédaction antérieure à celle issue de l'ordonnance n° 2021-1193 du 15 septembre 2021, et R. 624-5 du code de commerce"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 624-2",
+   "texte": "code de commerce"
+  },
+  {
+   "article": "R. 624-5",
+   "texte": "code de commerce"
+  }
+ ]
+}

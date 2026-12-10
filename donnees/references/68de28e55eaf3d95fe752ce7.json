@@ -1,0 +1,34 @@
+{
+ "numero": "23-23.293",
+ "date": "2025-10-02",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-28",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "article 2224 du code civil"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "2224",
+   "texte": "code civil"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "numero": "23-22.946",
+ "date": "2025-05-28",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2022-06-23",
+  "juridiction": "Cour d'appel de Metz"
+ },
+ "visa": [
+  "articles 4 et 954, alinéa 6, du code de procédure civile"
+ ],
+ "renvoi": "aucune",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "4",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "954",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

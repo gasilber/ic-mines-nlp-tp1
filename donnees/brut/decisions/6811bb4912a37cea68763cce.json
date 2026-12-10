@@ -1,0 +1,96 @@
+{
+ "id": "6811bb4912a37cea68763cce",
+ "source": "jurinet",
+ "text": "CIV. 3\n \n JL\n \n \n \n COUR DE CASSATION\n ______________________\n \n \n Arrêt du 30 avril 2025\n \n \n \n \n Rejet\n \n \n Mme TEILLER, président\n \n \n \n Arrêt n° 224 F-D\n \n Pourvoi n° M 23-19.008 \n \n \n \n \n R É P U B L I Q U E F R A N Ç A I S E \n \n _________________________\n \n AU NOM DU PEUPLE FRANÇAIS\n _________________________\n \n \n ARRÊT DE LA COUR DE CASSATION, TROISIÈME CHAMBRE CIVILE, DU 30 AVRIL 2025\n \n M. [L] [F], domicilié [Adresse 1], a formé le pourvoi n° M 23-19.008 contre l'arrêt rendu le 25 mai 2023 par la cour d'appel de Montpellier (3e chambre civile), dans le litige l'opposant à M. [O] [T], domicilié [Adresse 2], défendeur à la cassation.\n \n Le demandeur invoque, à l'appui de son pourvoi, deux moyens de cassation.\n \n Le dossier a été communiqué au procureur général.\n \n Sur le rapport de M. Brillet, conseiller, les observations de la SCP Boullez, avocat de M. [F], de la SCP Gatineau, Fattaccini et Rebeyrol, avocat de M. [T], après débats en l'audience publique du 18 mars 2025 où étaient présents Mme Teiller, président, M. Brillet, conseiller rapporteur, M. Boyer, conseiller doyen, et Mme Maréville, greffier de chambre,\n \n la troisième chambre civile de la Cour de cassation, composée des président et conseillers précités, après en avoir délibéré conformément à la loi, a rendu le présent arrêt.\n \n \n Faits et procédure \n \n 1. Selon l'arrêt attaqué (Montpellier, 25 mai 2023), à l'occasion de travaux de réhabilitation et d'extension d'un ancien domaine viticole dont il est le propriétaire, M. [T] a confié le ravalement des façades à M. [F].\n \n 2. Un litige est né entre les parties concernant la conformité, la qualité et le paiement des travaux réalisés.\n \n 3. M. [T], après expertise, a assigné M. [F] aux fins de nouvelle expertise et indemnisation de ses préjudices.\n \n Examen des moyens\n \n Sur le premier moyen et sur le second moyen, pris en sa première branche\n \n 4. En application de l'article 1014, alinéa 2, du code de procédure civile, il n'y a pas lieu de statuer par une décision spécialement motivée sur ces griefs qui ne sont manifestement pas de nature à entraîner la cassation.\n \n Sur le second moyen, pris en sa seconde branche\n \n Enoncé du moyen\n \n 5. M. [F] fait grief à l'arrêt de le condamner à payer à M. [T] une certaine somme au titre des défauts de finition et des travaux de reprise, alors « qu'en s'abstenant de répondre au moyen par lequel il a soutenu que M. [T] restait lui devoir la somme totale de 4 880,22 euros, la cour d'appel a méconnu les exigences de l'article 455 du code de procédure civile. »\n \n Réponse de la Cour \n \n 6. Le moyen, sous le couvert d'un défaut de réponse à conclusions, dénonce, en réalité, une omission de statuer qui, pouvant être réparée par la procédure prévue à l'article 463 du code de procédure civile, ne donne pas lieu à ouverture à cassation.\n \n 7. Le moyen est donc irrecevable. \n \n PAR CES MOTIFS, la Cour :\n \n REJETTE le pourvoi ;\n \n Condamne M. [F] aux dépens ;\n \n En application de l'article 700 du code de procédure civile, rejette les demandes ;\n \n Ainsi fait et jugé par la Cour de cassation, troisième chambre civile, et prononcé publiquement le trente avril deux mille vingt-cinq par mise à disposition de l'arrêt au greffe de la Cour, les parties ayant été préalablement avisées dans les conditions prévues au deuxième alinéa de l'article 450 du code de procédure civile.",
+ "chamber": "civ3",
+ "decision_date": "2025-04-30",
+ "decision_datetime": "2025-04-29T22:00:00.000Z",
+ "ecli": "ECLI:FR:CCASS:2025:C300224",
+ "jurisdiction": "cc",
+ "number": "23-19.008",
+ "numbers": [
+  "23-19.008"
+ ],
+ "publication": [],
+ "solution": "rejet",
+ "type": "other",
+ "formation": "frh",
+ "update_date": "2025-05-04",
+ "update_datetime": "2025-05-04T17:35:32.072Z",
+ "nac": null,
+ "portalis": null,
+ "files": [],
+ "zones": {
+  "introduction": [
+   {
+    "start": 0,
+    "end": 1320
+   }
+  ],
+  "expose": [
+   {
+    "start": 1320,
+    "end": 1796
+   }
+  ],
+  "moyens": [
+   {
+    "start": 1796,
+    "end": 1890
+   },
+   {
+    "start": 2117,
+    "end": 2560
+   }
+  ],
+  "motivations": [
+   {
+    "start": 2560,
+    "end": 2874
+   },
+   {
+    "start": 1890,
+    "end": 2117
+   }
+  ],
+  "dispositif": [
+   {
+    "start": 2874,
+    "end": 3373
+   }
+  ]
+ },
+ "contested": {
+  "date": "2023-05-25",
+  "title": "Cour d'appel de Montpellier\nA1",
+  "jurisdiction": "Cour d'appel de Montpellier",
+  "chamber": "A1",
+  "solution": "Confirme la décision déférée dans toutes ses dispositions, à l'égard de toutes les parties au recours",
+  "number": "18/06047"
+ },
+ "forward": null,
+ "timeline": [
+  {
+   "date": "2023-05-25",
+   "title": "Cour d'appel de Montpellier\nA1",
+   "jurisdiction": "Cour d'appel de Montpellier",
+   "chamber": "A1",
+   "solution": "Confirme la décision déférée dans toutes ses dispositions, à l'égard de toutes les parties au recours",
+   "number": "18/06047"
+  },
+  {
+   "date": "2025-04-30",
+   "title": "Cour de cassation\nTroisième chambre civile",
+   "jurisdiction": "Cour de cassation",
+   "chamber": "Troisième chambre civile",
+   "solution": "Rejet",
+   "number": "M2319008"
+  }
+ ],
+ "partial": false,
+ "visa": [],
+ "rapprochements": [],
+ "legacy": {},
+ "titlesAndSummaries": [],
+ "particularInterest": false
+}

@@ -1,0 +1,56 @@
+{
+ "numero": "23-23.494",
+ "date": "2025-04-29",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "b"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-09-01",
+  "juridiction": "Cour d'appel de Cayenne"
+ },
+ "visa": [
+  "article L. 1235-3 du code du travail, dans sa rédaction issue de la loi n° 2018-217 du 29 mars 2018",
+  "articles 1353 du code civil, L. 241-8, L. 243-1 et R. 243-6 du code de la sécurité sociale",
+  "article 624 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Cayenne",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "L. 1235-3",
+   "texte": "code du travail"
+  },
+  {
+   "article": "1353",
+   "texte": "code civil"
+  },
+  {
+   "article": "L. 241-8",
+   "texte": "code de la sécurité sociale"
+  },
+  {
+   "article": "L. 243-1",
+   "texte": "code de la sécurité sociale"
+  },
+  {
+   "article": "R. 243-6",
+   "texte": "code de la sécurité sociale"
+  },
+  {
+   "article": "624",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "numero": "24-10.018",
+ "date": "2025-11-13",
+ "chambre": "civ3",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-11-07",
+  "juridiction": "Cour d'appel de Reims"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 5,
+  "conseiller_referendaire": 4,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "2012-09-26",
+   "numero": "11-20.393"
+  }
+ ],
+ "articles": []
+}

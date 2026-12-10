@@ -1,0 +1,35 @@
+{
+ "numero": "24-16.132",
+ "date": "2025-10-01",
+ "chambre": "soc",
+ "formation": "fs",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-04-03",
+  "juridiction": "Cour d'appel de Reims"
+ },
+ "visa": [
+  "article 14.1 de l'avenant n° 3 du 16 juin 1955 relatif aux ingénieurs et cadres à la convention collective nationale des industries chimiques et connexes du 30 décembre 1952"
+ ],
+ "renvoi": "aucune",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "conseiller": 4,
+  "conseiller_referendaire": 2,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "14.1",
+   "texte": "avenant n° 3 du 16 juin 1955"
+  }
+ ]
+}

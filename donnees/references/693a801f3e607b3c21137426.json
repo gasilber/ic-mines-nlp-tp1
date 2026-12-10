@@ -1,0 +1,33 @@
+{
+ "numero": "23-13.396",
+ "date": "2025-12-11",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-02-08",
+  "juridiction": "Cour d'appel de Rouen"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "2022-01-19",
+   "numero": "20-21.422"
+  }
+ ],
+ "articles": []
+}

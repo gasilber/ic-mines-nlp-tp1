@@ -1,0 +1,32 @@
+{
+ "numero": "24-81.292",
+ "date": "2025-05-20",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-01-16",
+  "juridiction": "cour d'appel de Versailles"
+ },
+ "visa": [
+  "article 10 de la Convention européenne des droits de l'homme"
+ ],
+ "renvoi": "aucune",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "10",
+   "texte": "Convention européenne des droits de l'homme"
+  }
+ ]
+}

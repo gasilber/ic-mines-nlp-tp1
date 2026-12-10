@@ -1,0 +1,39 @@
+{
+ "numero": "23-18.705",
+ "date": "2025-11-13",
+ "chambre": "comm",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-04-27",
+  "juridiction": "Cour d'appel de Rouen"
+ },
+ "visa": [
+  "article 1240 du code civil",
+  "article 455 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Rouen",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "1240",
+   "texte": "code civil"
+  },
+  {
+   "article": "455",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

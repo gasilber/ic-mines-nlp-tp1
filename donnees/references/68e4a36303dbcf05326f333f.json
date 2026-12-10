@@ -1,0 +1,43 @@
+{
+ "numero": "24-81.319",
+ "date": "2025-10-07",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-01-18",
+  "juridiction": "cour d'appel de Nancy"
+ },
+ "visa": [
+  "article 593 du code de procédure pénale",
+  "article 324-1, alinéa 2, du code pénal"
+ ],
+ "renvoi": "cour d'appel de Metz",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "cr",
+   "date": "2023-06-14",
+   "numero": "22-80.544"
+  }
+ ],
+ "articles": [
+  {
+   "article": "593",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "324-1",
+   "texte": "code pénal"
+  }
+ ]
+}

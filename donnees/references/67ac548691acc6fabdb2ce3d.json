@@ -1,0 +1,36 @@
+{
+ "numero": "24-84.281",
+ "date": "2025-02-12",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2024-05-14",
+  "juridiction": "cour d'appel de Paris"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "cr",
+   "date": "1997-10-09",
+   "numero": "96-83.681"
+  },
+  {
+   "chambre": "cr",
+   "date": "2000-06-21",
+   "numero": "99-84.102"
+  }
+ ],
+ "articles": []
+}

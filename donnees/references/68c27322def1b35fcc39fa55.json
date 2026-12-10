@@ -1,0 +1,62 @@
+{
+ "numero": "23-24.032",
+ "date": "2025-09-11",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "annulation",
+ "attaquee": {
+  "date": "2023-09-20",
+  "juridiction": "Cour d'appel de Montpellier"
+ },
+ "visa": [
+  "article 6, § 1, de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales et les articles 2, 386, 908, 909, 910-4 et 912 du code de procédure civile, ces quatre derniers dans leur rédaction issue du décret n° 2017-891 du 6 mai 2017"
+ ],
+ "renvoi": "cour d'appel de Montpellier",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ2",
+   "date": "2024-03-07",
+   "numero": "21-19.475"
+  }
+ ],
+ "articles": [
+  {
+   "article": "6",
+   "texte": "Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+  },
+  {
+   "article": "2",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "386",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "908",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "909",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "910-4",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "912",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

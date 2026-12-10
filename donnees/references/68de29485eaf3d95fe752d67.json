@@ -1,0 +1,40 @@
+{
+ "numero": "23-10.380",
+ "date": "2025-10-02",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2021-12-08",
+  "juridiction": "Cour d'appel de Bordeaux"
+ },
+ "visa": [
+  "article 6, § 1, de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, les articles 562 et 901, 4° du code de procédure civile, dans leur rédaction issue du décret n° 2015-891 du 6 mai 2017"
+ ],
+ "renvoi": "cour d'appel de Bordeaux",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "6",
+   "texte": "Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+  },
+  {
+   "article": "562",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "901",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

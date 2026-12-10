@@ -1,0 +1,36 @@
+{
+ "numero": "24-86.211",
+ "date": "2025-06-11",
+ "chambre": "cr",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-09-16",
+  "juridiction": "tribunal de police de Nantes"
+ },
+ "visa": [
+  "articles 9 et 9-2 du code de procédure pénale"
+ ],
+ "renvoi": "tribunal de police de Nantes",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "9",
+   "texte": "code de procédure pénale"
+  },
+  {
+   "article": "9-2",
+   "texte": "code de procédure pénale"
+  }
+ ]
+}

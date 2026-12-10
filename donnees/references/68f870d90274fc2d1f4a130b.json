@@ -1,0 +1,34 @@
+{
+ "numero": "24-16.561",
+ "date": "2025-10-22",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-10-26",
+  "juridiction": "Cour d'appel de Rouen"
+ },
+ "visa": [
+  "article 455 du code de procédure civile"
+ ],
+ "renvoi": "cour d'appel de Caen",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "455",
+   "texte": "code de procédure civile"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "numero": "23-16.698",
+ "date": "2025-01-09",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-03-23",
+  "juridiction": "Cour d'appel de Caen"
+ },
+ "visa": [
+  "article 1722 du code civil"
+ ],
+ "renvoi": "cour d'appel de Rouen",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ3",
+   "date": "1998-09-30",
+   "numero": "96-17.684"
+  },
+  {
+   "chambre": "civ3",
+   "date": "2003-04-02",
+   "numero": "01-17.724"
+  }
+ ],
+ "articles": [
+  {
+   "article": "1722",
+   "texte": "code civil"
+  }
+ ]
+}

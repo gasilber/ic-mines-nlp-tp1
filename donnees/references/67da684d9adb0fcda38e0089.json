@@ -1,0 +1,36 @@
+{
+ "numero": "24-13.828",
+ "date": "2025-03-19",
+ "chambre": "civ1",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2024-03-26",
+  "juridiction": "Cour d'appel de Versailles"
+ },
+ "visa": [
+  "articles 2 et 3 de l'ordonnance n° 45-1418 du 28 juin 1945 relative à la discipline des notaires et de certains officiers ministériels et le principe de proportionnalité"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": null,
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": [
+  {
+   "article": "2",
+   "texte": "ordonnance n° 45-1418 du 28 juin 1945"
+  },
+  {
+   "article": "3",
+   "texte": "ordonnance n° 45-1418 du 28 juin 1945"
+  }
+ ]
+}

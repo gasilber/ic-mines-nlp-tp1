@@ -1,0 +1,28 @@
+{
+ "numero": "23-22.395",
+ "date": "2025-03-27",
+ "chambre": "civ3",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-05-17",
+  "juridiction": "Cour d'appel de Chambéry"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  1500,
+  1500
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

@@ -1,0 +1,28 @@
+{
+ "numero": "23-20.471",
+ "date": "2025-05-07",
+ "chambre": "comm",
+ "formation": "fs",
+ "publication": [
+  "b"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-06-29",
+  "juridiction": "Cour d'appel de Caen"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 7,
+  "conseiller_referendaire": 4,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

@@ -1,0 +1,28 @@
+{
+ "numero": "23-20.517",
+ "date": "2025-01-29",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "cassation",
+ "attaquee": {
+  "date": "2023-04-26",
+  "juridiction": "Cour d'appel de Bordeaux"
+ },
+ "visa": [
+  "notes DP. 32.58 et DP. 32.60 et les circulaires PERS. 952 et PERS. 954"
+ ],
+ "renvoi": "cour d'appel de Toulouse",
+ "article_700": [],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "avocat_general": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}

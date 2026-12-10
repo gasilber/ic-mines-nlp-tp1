@@ -1,0 +1,57 @@
+{
+ "numero": "23-21.637",
+ "date": "2025-04-09",
+ "chambre": "soc",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "annulation",
+ "attaquee": {
+  "date": "2023-05-10",
+  "juridiction": "Cour d'appel de Paris"
+ },
+ "visa": [
+  "articles 542, 909 et 954 du code de procédure civile et l'article 6 § 1 de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+ ],
+ "renvoi": "cour d'appel de Paris",
+ "article_700": [
+  3000
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "conseiller": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [
+  {
+   "chambre": "civ2",
+   "date": "2020-09-17",
+   "numero": "18-23.626"
+  },
+  {
+   "chambre": "civ2",
+   "date": "2021-07-01",
+   "numero": "20-10.694"
+  }
+ ],
+ "articles": [
+  {
+   "article": "542",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "909",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "954",
+   "texte": "code de procédure civile"
+  },
+  {
+   "article": "6",
+   "texte": "Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
+  }
+ ]
+}

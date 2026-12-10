@@ -1,0 +1,27 @@
+{
+ "numero": "23-16.576",
+ "date": "2025-10-16",
+ "chambre": "civ2",
+ "formation": "f",
+ "publication": [
+  "n"
+ ],
+ "solution": "rejet",
+ "attaquee": {
+  "date": "2023-03-28",
+  "juridiction": "Cour d'appel d'Orléans"
+ },
+ "visa": [],
+ "renvoi": null,
+ "article_700": [
+  400
+ ],
+ "composition": {
+  "president": 1,
+  "rapporteur": 1,
+  "doyen": 1,
+  "greffier": 1
+ },
+ "arrets_cites": [],
+ "articles": []
+}
