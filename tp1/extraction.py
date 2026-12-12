@@ -7,9 +7,22 @@ sont dans le README.
 """
 
 import re
+import unicodedata
 
-MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
-        "septembre", "octobre", "novembre", "décembre"]
+MOIS = [
+    "janvier",
+    "février",
+    "mars",
+    "avril",
+    "mai",
+    "juin",
+    "juillet",
+    "août",
+    "septembre",
+    "octobre",
+    "novembre",
+    "décembre",
+]
 
 
 def numero(d):
@@ -26,7 +39,11 @@ def date(d):
 
     Exemple : la date de la ligne « ARRÊT DE LA COUR DE CASSATION, TROISIÈME CHAMBRE CIVILE, DU 18 DÉCEMBRE 2025 ».
     """
-    m = re.search(r"ARRÊT DE LA COUR DE CASSATION,.*?\sDU\s+(1ER|\d{1,2})\s+(\w+)\s+(\d{4})", d.texte, re.S)
+    m = re.search(
+        r"ARRÊT DE LA COUR DE CASSATION,.*?\sDU\s+(1ER|\d{1,2})\s+(\w+)\s+(\d{4})",
+        d.texte,
+        re.S,
+    )
     if not m:
         return None
     jour, mois, annee = m.groups()
@@ -38,22 +55,64 @@ def date(d):
 
 def chambre(d):
     """La chambre : "civ1", "civ2", "civ3", "comm", "soc" ou "cr"."""
-    return None  # à écrire
+    m = re.search(r"(CIV|COMM|SOC)\.\s+([1-3])?", d.texte)
+    if not m:
+        m = re.search(r"CHAMBRE\sCRIMINELLE", d.texte)
+        if not m:
+            return None
+        return "cr"
+    type_chambre, numero_chambre = m.groups()
+    if numero_chambre:
+        return f"{type_chambre.lower()}{numero_chambre}"
+    return f"{type_chambre.lower()}"
 
 
 def formation(d):
     """La formation : "f" (restreinte), "fs" (section) ou "fp" (plénière de chambre)."""
-    return None  # à écrire
+    m = re.search(r"Arrêt\s+n°\s\d+\s(FS|FD|F)", d.texte)
+    if not m:
+        m = re.search(r"N°\s\w\s\S+\s(FS|FD|F)", d.texte)
+    if not m:
+        return None
+    formation = m.group(1)
+    return formation.lower()
 
 
 def publication(d):
     """La liste des publications, comme ["b"] ou ["b", "r"]. Une décision non publiée donne ["n"]."""
-    return None  # à écrire
+    m = re.search(r"(FS|FD|F)-(B)\+?(R)?", d.texte)
+    if not m:
+        return ["n"]
+    _, b, r = m.groups()
+    if not b:
+        return ["n"]
+    if not r:
+        return ["b"]
+    return ["b", "r"]
 
 
 def solution(d):
     """La solution : "cassation", "rejet", "irrecevabilite", "nonlieu", "annulation", "rabat", "designation" ou "renvoi"."""
-    return None  # à écrire
+    source = d.zone("introduction")
+    if source == "":
+        source = d.texte
+    matches = re.findall(
+        r"\b(Rejet|Non-lieu|NON-LIEU|Irrecevabilité|Annulation|Désignation|Designation|DESIGNATION|Rejet|REJET|Rabat|Cassation|CASSATION PARTIELLE|CASSATION)\b",
+        source,
+    )
+
+    if len(matches) == 0:
+        return None
+
+    for m in matches:
+        solution = m.lower()
+        solution = re.sub(r"é", "e", solution)
+        solution = re.sub(r"-", "", solution)
+        if solution == "cassation":
+            continue
+        return solution.split(" ")[0]
+
+    return "cassation"
 
 
 def attaquee(d):
@@ -67,6 +126,7 @@ def visa(d):
 
 
 # ---------------------------------------------------------------- niveau 2, pour aller plus loin
+
 
 def renvoi(d):
     """La juridiction devant laquelle la Cour renvoie l'affaire, comme "cour d'appel de Paris". Elle vaut "aucune" sans renvoi.
@@ -100,7 +160,9 @@ def arrets_cites(d):
 
 # ---------------------------------------------------------------- défi
 
+
 def articles(d):
     """Les articles visés, chacun avec le texte auquel il appartient, comme
-    [{"article": "954", "texte": "code de procédure civile"}, {"article": "L. 1235-3", "texte": "code du travail"}]."""
+    [{"article": "954", "texte": "code de procédure civile"}, {"article": "L. 1235-3", "texte": "code du travail"}].
+    """
     return None  # à écrire
