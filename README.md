@@ -261,7 +261,6 @@ donnees/references/<id>.json  les références de chaque arrêt
 donnees/jeux.json             les identifiants des deux jeux
 donnees/brut/                 les réponses de l'API Judilibre, d'où tout le reste est refait
 outils/                       les scripts qui ont tiré l'échantillon et construit les références
-docs/                         les notes de conception du TP
 ```
 
 `outils/regles_references.py` contient les règles qui construisent les références tirées du texte, soit le visa, la décision attaquée en chambre criminelle, le niveau 2 et le défi. Le lire avant d'avoir fini revient à lire une correction. Vous pourrez y comparer vos règles une fois le TP rendu.
