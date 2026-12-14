@@ -261,9 +261,21 @@ donnees/references/<id>.json  les références de chaque arrêt
 donnees/jeux.json             les identifiants des deux jeux
 donnees/brut/                 les réponses de l'API Judilibre, d'où tout le reste est refait
 outils/                       les scripts qui ont tiré l'échantillon et construit les références
+correction/extraction.py      la correction, publiée après la date de rendu
 ```
 
 `outils/regles_references.py` contient les règles qui construisent les références tirées du texte, soit le visa, la décision attaquée en chambre criminelle, le niveau 2 et le défi. Le lire avant d'avoir fini revient à lire une correction. Vous pourrez y comparer vos règles une fois le TP rendu.
+
+## La correction
+
+La correction est dans `correction/extraction.py`, publiée le 14 décembre 2026, après la date de rendu. Elle donne une règle pour chacun des huit champs du niveau 1, puis reprend pour le niveau 2 et le défi les règles de `outils/regles_references.py`. Elle se mesure comme vos règles :
+
+```sh
+python3 -m tp1.score --extraction correction.extraction
+python3 -m tp1.score --extraction correction.extraction --test
+```
+
+Elle a été écrite en lisant les 300 arrêts, ceux du jeu de test compris. Elle obtient donc 100 % sur le jeu de mise au point et presque 100 % sur le jeu de test : 98,5 % pour `composition` et 99,5 % pour `articles`, et 100 % pour les autres champs. Ses scores ne se comparent pas aux vôtres, qui ne devaient pas regarder le jeu de test. Comparez plutôt vos règles aux siennes, champ par champ, sur les arrêts où elles diffèrent.
 
 ## Source et licence des données
 
