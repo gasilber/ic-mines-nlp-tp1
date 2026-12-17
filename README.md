@@ -1,14 +1,14 @@
 # TP 1 : extraire des informations d'arrêts de la Cour de cassation
 
-Le cours n°2 a présenté les expressions régulières, ce TP vous demande des les appliquer à un vrai corpus de 300 arrêts rendus par la Cour de cassation en 2025. Vous écrirez une fonction par champ à extraire, comme la chambre, la solution ou la décision attaquée. Une commande mesurera ensuite l'exactitude de vos règles, champ par champ, sur un jeu de mise au point puis, une seule fois, sur un jeu de test.
+Les expressions régulières ont été présentées au cours n°2 et vous les appliquez dans ce TP à un vrai corpus de 300 arrêts rendus par la Cour de cassation en 2025. Vous écrirez une fonction par champ à extraire, comme la chambre, la solution ou la décision attaquée. Une commande mesurera ensuite l'exactitude de vos règles, champ par champ, sur un jeu de mise au point puis, une seule fois, sur un jeu de test.
 
 Le TP a trois niveaux:
 
 - **le niveau 1** est l'attente minimale. Il compte huit champs, dont deux sont écrits en exemple. Vous écrirez les six autres;
 - **le niveau 2** est pour aller plus loin. Il compte quatre champs plus difficiles, qui sont la cour de renvoi, les frais de l'article 700, la composition de la cour et les arrêts cités;
-- **le défi** est très difficile. Il décompose le visa en articles et rattache chaque article au texte auquel il appartient.
+- **le défi** est très difficile. Le visa y est décomposé en articles et chaque article est rattaché au texte auquel il appartient.
 
-Le TP est fait quand vous avez rendu le fichier que prépare `python3 -m tp1.rendu`, avec vos règles du niveau 1 et votre fichier `RESULTATS.md` (voir « Ce que vous rendez »). Les assistants de programmation sont permis mais fortement déconseillé (vous apprendrez moins de choses).
+Le TP est fait quand vous avez rendu le fichier produit par `python3 -m tp1.rendu`, avec vos règles du niveau 1 et votre fichier `RESULTATS.md` (voir « Ce que vous rendez »). Les assistants de programmation sont permis mais fortement déconseillé (vous apprendrez moins de choses).
 
 ## Installer
 
@@ -29,9 +29,9 @@ La dernière commande affiche le tableau des scores. Seuls le numéro et la date
 Les arrêts sont répartis en deux jeux, tirés au hasard dans chaque chambre :
 
 - **le jeu de mise au point** compte 102 arrêts. Vous y lisez les textes, les références et vos erreurs autant que vous le voulez ;
-- **le jeu de test** compte 198 arrêts. Il mesure vos règles sur des textes que vous n'avez pas vus. Il ne sert qu'une fois, à la fin. **Ne lisez pas ses textes avant**.
+- **le jeu de test** compte 198 arrêts. Il sert à mesurer vos règles sur des textes que vous n'avez pas vus. Il ne sert qu'une fois, à la fin. **Ne lisez pas ses textes avant**.
 
-`donnees/references/` donne, pour chaque arrêt, la valeur attendue de chaque champ, que l'on appelle sa référence. Une référence `null` veut dire que le champ n'a pas de valeur pour cet arrêt. Il ne compte alors pas, quoi que rende votre règle.
+`donnees/references/` donne, pour chaque arrêt, la valeur attendue de chaque champ, que l'on appelle sa référence. Une référence `null` signifie que le champ n'a pas de valeur pour cet arrêt. Il ne compte alors pas, quoi que rende votre règle.
 
 ### Lire un arrêt
 
@@ -54,7 +54,7 @@ for d in donnees.jeu("mise_au_point"):     # les 102 arrêts du jeu de mise au p
     ...
 ```
 
-Voici le début du texte de cet arrêt de la troisième chambre civile, dont les lignes vides sont réduites. Le texte garde la mise en page de l'original, avec ses lignes vides, ses espaces en début de ligne et ses titres en lettres espacées. Les noms des parties sont occultés par la Cour (« Mme [K] [V] »). Le nom de la présidente est remplacé ici par X.
+Voici le début du texte de cet arrêt de la troisième chambre civile, dont les lignes vides sont réduites. Le texte a la mise en page de l'original, avec ses lignes vides, ses espaces en début de ligne et ses titres en lettres espacées. Les noms des parties sont occultés par la Cour (« Mme [K] [V] »). Le nom de la présidente est remplacé ici par X.
 
 ```
 CIV. 3
@@ -89,7 +89,7 @@ Les arrêts de la chambre criminelle ont un autre en-tête. Leur numéro vient e
 
 ## Écrire les règles
 
-`tp1/extraction.py` contient une fonction par champ. Chacune reçoit un arrêt et rend la valeur du champ. Elle rend `None` quand elle ne la trouve pas. `numero` et `date` sont écrites en exemple. Les autres rendent `None` en attendant les vôtres. Voici l'exemple du numéro.
+`tp1/extraction.py` contient une fonction par champ. Chacune reçoit un arrêt et rend la valeur du champ. Elle rend `None` quand elle ne la trouve pas. `numero` et `date` sont écrites en exemple. Les autres rendent `None` tant que vous ne les avez pas écrites. Voici l'exemple du numéro.
 
 ```python
 def numero(d):
@@ -128,7 +128,7 @@ Voici quelques rappels sur le module `re` de Python, que décrivent sa [document
 
 - `re.search(motif, texte)` rend la première occurrence du motif ou `None`. `re.findall` rend toutes les occurrences et `re.finditer` parcourt les objets qui les décrivent.
 - Un groupe nommé s'écrit `(?P<jour>\d+)` et se lit avec `m["jour"]`.
-- L'option `re.S` fait reconnaître le saut de ligne par le point. L'option `re.M` fait valoir `^` et `$` au début et à la fin de chaque ligne. L'option `re.I` ignore la casse.
+- L'option `re.S` fait reconnaître le saut de ligne par le point. L'option `re.M` fait valoir `^` et `$` au début et à la fin de chaque ligne. Avec l'option `re.I`, la casse ne compte pas.
 - `.*?` reconnaît le moins de caractères possible, au lieu du plus possible pour `.*`.
 - `\s` reconnaît aussi le saut de ligne et les espaces insécables. Une somme comme « 3 000 euros » s'écrit le plus souvent avec une espace ordinaire, mais parfois avec une espace insécable ou un point.
 - Chercher dans une zone plutôt que dans tout le texte évite bien des faux positifs.
@@ -152,7 +152,7 @@ python3 -m tp1.score --test                   # le tableau du jeu de test
 python3 -m tp1.score --test --erreurs attaquee
 ```
 
-Ne modifiez plus vos règles après cette mesure. Une règle corrigée d'après les erreurs du jeu de test ne dit plus rien de ce qu'elle ferait sur des textes nouveaux.
+Ne modifiez plus vos règles après cette mesure. Le score d'une règle corrigée d'après les erreurs du jeu de test ne mesure plus ce qu'elle donnerait sur des textes nouveaux.
 
 ## Les champs du niveau 1
 
@@ -173,7 +173,7 @@ Les conventions du niveau 1 sont les suivantes.
 
 1. **Le numéro** est celui du premier pourvoi quand plusieurs pourvois sont joints.
 2. **La publication** se compare comme un ensemble, si bien que l'ordre des lettres ne compte pas. Un arrêt non publié vaut `["n"]`, que son code porte un D ou aucune lettre, comme « F » ou « FS ».
-3. **La solution** est celle de l'en-tête. Quand l'en-tête en nomme deux, comme « REJET » puis « CASSATION PARTIELLE » pour deux pourvois, la référence garde la cassation. Une cassation partielle ou sans renvoi reste une cassation.
+3. **La solution** est celle de l'en-tête. Quand l'en-tête en nomme deux, comme « REJET » puis « CASSATION PARTIELLE » pour deux pourvois, la référence est la cassation. Une cassation partielle ou sans renvoi reste une cassation.
 4. **La décision attaquée** a deux parties, sa date et sa juridiction. La juridiction est la cour ou le tribunal, sans sa chambre ni son président : « par le premier président de la cour d'appel de Douai » donne « cour d'appel de Douai » et « la chambre de l'instruction de la cour d'appel de Nancy » donne « cour d'appel de Nancy ». Quand plusieurs pourvois sont joints, la référence est la décision attaquée par le premier. Quand un pourvoi attaque plusieurs décisions, elle prend la plus récente. Le rabat d'un arrêt prend la décision attaquée par le pourvoi d'origine. Les requêtes en renvoi ou en désignation de juridiction n'ont pas de référence pour ce champ, pas plus que les recours contre un refus d'inscription sur une liste d'experts.
 5. **Le visa** est la liste des lignes qui commencent par « Vu » avant « PAR CES MOTIFS », une entrée par ligne. Chaque entrée perd « Vu », l'article qui suit (« l' », « les ») et la ponctuation finale. Le « Vu l'article 700 du code de procédure civile » du dispositif n'en fait donc pas partie. Un arrêt sans ligne « Vu » a pour référence la liste vide, qui compte comme une autre : rendez alors `[]` et non `None`.
 6. **Les textes se comparent après normalisation**, pour les juridictions, le visa et les articles : sans la casse, sans les accents, sans article initial ni ponctuation autour, les traits d'union comptant comme des espaces. « Cour d'appel d'Aix en Provence » vaut ainsi « cour d'appel d'Aix-en-Provence ».
@@ -196,7 +196,7 @@ Les conventions du niveau 2 sont les suivantes.
 
 ## Le défi
 
-Le champ `articles` reprend les lignes du visa et donne, pour chaque article nommé, le texte auquel il appartient.
+Le champ `articles` part des lignes du visa et donne, pour chaque article nommé, le texte auquel il appartient.
 
 ```python
 [{"article": "954", "texte": "code de procédure civile"}, {"article": "L. 1235-3", "texte": "code du travail"}]
@@ -211,14 +211,14 @@ Voici quatre exemples de lignes de visa écrits sur le modèle de celles du corp
 | « l'article 6, § 1, de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales » | 6 de la Convention de sauvegarde des droits de l'homme et des libertés fondamentales |
 | « les articles 380-1 à 380-3 du code de procédure pénale et 593 du même code » | 380-1, 380-2, 380-3 et 593 du code de procédure pénale |
 
-Une seule expression régulière ne suffit pas. Il faut un petit analyseur qui découpe la ligne, garde les articles en attente jusqu'à ce que leur texte soit nommé et se souvienne du dernier code.
+Une seule expression régulière ne suffit pas. Il faut un petit analyseur qui découpe la ligne, garde les articles en attente jusqu'à ce que leur texte soit nommé et conserve le dernier code.
 
 11. **Les articles** suivent ces conventions.
     - Les subdivisions disparaissent, comme « alinéa 3 », « § 1 », « II » ou « 1° ».
     - Un intervalle comme « articles 20 à 22 » ou « 380-1 à 380-3 » donne chaque article.
     - « Du même code » renvoie au dernier code nommé.
     - Les textes nommés par une clause de version, comme « dans sa rédaction issue de la loi n° … », ne sont pas visés.
-    - Le nom d'un texte est celui qu'écrit la ligne, sans sa description : « loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance » donne « loi n° 75-1334 du 31 décembre 1975 ». Un sigle reste un sigle, comme « CESEDA ».
+    - Le nom d'un texte est celui qui est écrit dans la ligne, sans sa description : « loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance » donne « loi n° 75-1334 du 31 décembre 1975 ». Un sigle reste un sigle, comme « CESEDA ».
     - Un principe ou une note sans article ne donne rien. Un arrêt sans ligne « Vu » vaut `[]`.
     - Le numéro d'un article se compare sans espace ni point après sa lettre : « L. 743-23 » vaut « L743-23 », « 1er » vaut « 1 » et « 44 bis » vaut « 44bis ». Le texte se compare comme les autres textes.
 
@@ -226,7 +226,7 @@ Une seule expression régulière ne suffit pas. Il faut un petit analyseur qui d
 
 La date et l'heure limite de rendu de vos résultats est le **11/12/2026 à 23h59 AoE**.
 
-Vous rendrez un seul fichier, que prépare la commande `python3 -m tp1.rendu`. Avant de la lancer, remplissez `RESULTATS.md`, à la racine du dépôt. Ses commentaires disent quoi écrire dans chaque partie.
+Vous rendrez un seul fichier, produit par la commande `python3 -m tp1.rendu`. Avant de la lancer, remplissez `RESULTATS.md`, à la racine du dépôt. Ses commentaires donnent la consigne de chaque partie.
 
 - **Votre adresse électronique de l'école** va sur la ligne « Adresse électronique : ». Elle donne son nom au fichier de rendu.
 - **Trois erreurs du jeu de test.** Prenez-les si possible dans trois champs différents. Pour chacune, donnez l'arrêt, la valeur attendue et la valeur obtenue. Expliquez sa cause : une variante peut manquer au jeu de mise au point, une règle peut être trop étroite ou trop large et une référence peut être discutable. Dites ce qu'il aurait fallu pour l'éviter.
@@ -239,7 +239,7 @@ Si une référence vous semble fausse, signalez-la dans la partie « Remarques �
 python3 -m tp1.rendu
 ```
 
-La commande vérifie que `RESULTATS.md` est rempli. Elle mesure vos règles sur les deux jeux, puis écrit à la racine du dépôt le fichier `tp1-<votre adresse>.zip`. Ce fichier contient `tp1/extraction.py`, `RESULTATS.md` et les scores des deux jeux, que vous n'avez donc pas à recopier. Vos règles doivent tenir dans `tp1/extraction.py` et n'employer que la bibliothèque standard, car elles doivent pouvoir tourner chez l'enseignant. Vous pouvez relancer la commande autant de fois que nécessaire, car elle remplace le fichier.
+La commande vérifie que `RESULTATS.md` est rempli. Elle mesure vos règles sur les deux jeux, puis écrit à la racine du dépôt le fichier `tp1-<votre adresse>.zip`. Ce fichier contient `tp1/extraction.py`, `RESULTATS.md` et les scores des deux jeux, que vous n'avez donc pas à recopier. Vos règles doivent tenir dans `tp1/extraction.py` et ne dépendre que de la bibliothèque standard, car elles doivent pouvoir tourner chez l'enseignant. Vous pouvez relancer la commande autant de fois que nécessaire, car elle remplace le fichier.
 
 Déposez ce fichier dans le dossier de dépôt du cloud de l'école :
 
@@ -255,27 +255,27 @@ RESULTATS.md                  vos résultats, à remplir avant le rendu
 tp1/extraction.py             vos règles : une fonction par champ
 tp1/donnees.py                le chargement des arrêts, de leurs zones et des références
 tp1/score.py                  la commande de score
-tp1/rendu.py                  la commande qui prépare le fichier de rendu
+tp1/rendu.py                  la commande qui produit le fichier de rendu
 donnees/decisions/<id>.json   le texte de chaque arrêt et ses zones
 donnees/references/<id>.json  les références de chaque arrêt
 donnees/jeux.json             les identifiants des deux jeux
 donnees/brut/                 les réponses de l'API Judilibre, d'où tout le reste est refait
-outils/                       les scripts qui ont tiré l'échantillon et construit les références
+outils/                       les scripts qui ont servi à tirer l'échantillon et à construire les références
 correction/extraction.py      la correction, publiée après la date de rendu
 ```
 
-`outils/regles_references.py` contient les règles qui construisent les références tirées du texte, soit le visa, la décision attaquée en chambre criminelle, le niveau 2 et le défi. Le lire avant d'avoir fini revient à lire une correction. Vous pourrez y comparer vos règles une fois le TP rendu.
+`outils/regles_references.py` contient les règles qui produisent les références tirées du texte, soit le visa, la décision attaquée en chambre criminelle, le niveau 2 et le défi. Le lire avant d'avoir fini revient à lire une correction. Vous pourrez y comparer vos règles une fois le TP rendu.
 
 ## La correction
 
-La correction est dans `correction/extraction.py`, publiée le 14 décembre 2026, après la date de rendu. Elle donne une règle pour chacun des huit champs du niveau 1, puis reprend pour le niveau 2 et le défi les règles de `outils/regles_references.py`. Elle se mesure comme vos règles :
+La correction est dans `correction/extraction.py`, publiée le 14 décembre 2026, après la date de rendu. Elle contient une règle pour chacun des huit champs du niveau 1 puis, pour le niveau 2 et le défi, les règles de `outils/regles_references.py`. Elle se mesure comme vos règles :
 
 ```sh
 python3 -m tp1.score --extraction correction.extraction
 python3 -m tp1.score --extraction correction.extraction --test
 ```
 
-Elle a été écrite en lisant les 300 arrêts, ceux du jeu de test compris. Elle obtient donc 100 % sur le jeu de mise au point et presque 100 % sur le jeu de test : 98,5 % pour `composition` et 99,5 % pour `articles`, et 100 % pour les autres champs. Ses scores ne se comparent pas aux vôtres, qui ne devaient pas regarder le jeu de test. Comparez plutôt vos règles aux siennes, champ par champ, sur les arrêts où elles diffèrent.
+Elle a été écrite en lisant les 300 arrêts, ceux du jeu de test compris. Elle atteint donc 100 % sur le jeu de mise au point et presque 100 % sur le jeu de test : 98,5 % pour `composition`, 99,5 % pour `articles` et 100 % pour les autres champs. Ses scores ne se comparent pas aux vôtres, puisque vous ne deviez pas regarder le jeu de test. Comparez plutôt vos règles aux siennes, champ par champ, sur les arrêts où elles diffèrent.
 
 ## Source et licence des données
 
